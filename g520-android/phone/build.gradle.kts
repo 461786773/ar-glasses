@@ -55,8 +55,6 @@ dependencies {
     implementation(project(":core"))
     // 投屏协议（纯 Kotlin JVM）：握手 / 帧头 / BLE 指令
     implementation(project(":cast-proto"))
-    // 拍照去重 / 质量评分（android-src 库）
-    implementation(project(":biai-glasses"))
     implementation(libs.appcompat)
     implementation(libs.material)
     implementation(libs.constraintlayout)

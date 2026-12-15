@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Library 清单：无 Activity。权限由宿主 App 按需声明。 -->
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- OpenCV / ONNX 推理本身不强制网络；若从网络拉取模型再在宿主侧加 INTERNET -->
-</manifest>

@@ -44,7 +44,3 @@ include(":phone")
 include(":qc")
 // 投屏协议（纯 Kotlin JVM）：握手 / 帧头 / BLE 指令，Pad 与眼镜共用
 include(":cast-proto")
-
-// 眼镜端算法库（android-src 通过宿主 include，而不是拷贝进工程）
-include(":biai-glasses")
-project(":biai-glasses").projectDir = file("../android-src")
