@@ -1,2 +1,0 @@
--keep class com.goolton.content_sdk.** { *; }
--keep class com.android.m_ble.** { *; }

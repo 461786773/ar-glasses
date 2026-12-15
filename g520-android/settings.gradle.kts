@@ -40,8 +40,6 @@ dependencyResolutionManagement {
 rootProject.name = "G520"
 include(":core")
 include(":phone")
-include(":glasses")
-include(":mvp")
 // 照片质检 + 事件分组（纯 Kotlin，不依赖 Android / OpenCV / ORT 编译期依赖）
 include(":qc")
 // 投屏协议（纯 Kotlin JVM）：握手 / 帧头 / BLE 指令，Pad 与眼镜共用

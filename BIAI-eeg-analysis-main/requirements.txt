@@ -1,4 +1,0 @@
-# Windows: pip install -r requirements.txt
-numpy>=2.0
-matplotlib>=3.8
-pyserial>=3.5
