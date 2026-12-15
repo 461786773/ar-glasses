@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
+    <!--
+      Android 12+ 的 BLE 扫描权限。
+
+      **必须带 neverForLocation**：不带时系统会把扫描视为「可能推导地理位置」，
+      额外要求 ACCESS_FINE_LOCATION 已授予；而本应用并不需要定位，也没有声明
+      31+ 的定位权限（下面两个 maxSdkVersion=30 只覆盖旧系统）。结果是
+      BLUETOOTH_SCAN 显示已授予、扫描却不返回任何设备——曾导致「Pad 搜不到眼镜」，
+      而系统自带蓝牙工具能搜到（它自带定位权限）。
+
+      本应用只按名称/RSSI 选设备，不推导物理位置，符合该标志的适用前提。
+    -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_SCAN"
+        android:usesPermissionFlags="neverForLocation" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="true" />
+
+    <application
+        android:name=".G520App"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.G520Phone"
+        android:usesCleartextTraffic="true">
+
+        <activity
+            android:name=".ui.home.HomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.album.AlbumActivity" />
+
+        <activity
+            android:name=".ui.cast.CastActivity"
+            android:theme="@style/Theme.G520Phone.Viewer" />
+
+        <activity
+            android:name=".ui.highlight.HighlightActivity" />
+
+        <activity
+            android:name=".ui.viewer.PhotoViewActivity"
+            android:theme="@style/Theme.G520Phone.Viewer" />
+    </application>
+</manifest>

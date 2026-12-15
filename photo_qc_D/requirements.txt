@@ -1,0 +1,5 @@
+opencv-python
+numpy
+torch>=2.0
+torchvision>=0.15
+scikit-learn>=1.2

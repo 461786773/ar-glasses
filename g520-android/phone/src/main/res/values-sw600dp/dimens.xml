@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Pad 横屏尺寸（最短边 ≥ 600 dp）。数值取自设计稿 design-svg/P03-首页-已连接实时.svg。
+
+  P03 画布是 1280×800 px，而 Xiaomi Pad 5 Pro 5G 是 2560×1600 @320dpi
+  = 1280×800 dp —— 设计稿的 px 与这里的 dp 是 **1:1** 对应，可以直接照抄。
+
+  P03 的竖向排布（dp，从画布顶部算）：
+    0   顶栏 64
+    64  分隔线 1
+    88  连接卡片 72
+    160 ← 空隙 20
+    180 图表区 466
+    646 ← 空隙 16
+    662 相册入口 88
+    750 底部留白 50
+
+  这里把「空隙」抽成 dimen，图表区改为 weight 撑满剩余高度：
+  不同 Pad 的状态栏/导航栏吃掉的高度不一样，固定 466 dp 只会在 P03 画布上刚好，
+  在真机上要么留白要么挤出屏幕。宽度同理用 weight 二等分，不写死 596 dp。
+-->
+<resources>
+    <dimen name="page_margin">32dp</dimen>
+    <dimen name="card_radius">20dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <!-- P03：652 - (32 + 596) = 24 -->
+    <dimen name="card_gap">24dp</dimen>
+
+    <!-- P03 顶栏高 64 dp；手机横屏的 values-land 会把它压到 56，这里是平板，恢复 64 -->
+    <dimen name="app_bar_height">64dp</dimen>
+    <dimen name="button_height">42dp</dimen>
+
+    <!-- P03：88 - (64 + 1) = 23，取 24 -->
+    <dimen name="pad_header_gap">24dp</dimen>
+    <!-- P03：180 - (88 + 72) = 20 -->
+    <dimen name="pad_chart_gap">20dp</dimen>
+    <!-- P03：662 - (180 + 466) = 16 -->
+    <dimen name="pad_album_gap">16dp</dimen>
+    <dimen name="pad_conn_height">72dp</dimen>
+    <dimen name="pad_album_height">88dp</dimen>
+
+    <!-- P07 相册：6 列 / 176 dp 缩略图（与 values-w600dp-land/integers.xml 呼应） -->
+    <dimen name="thumb_size">176dp</dimen>
+    <dimen name="thumb_gap">12dp</dimen>
+    <dimen name="thumb_radius">12dp</dimen>
+</resources>

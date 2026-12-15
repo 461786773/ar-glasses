@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">G520 MVP</string>
+    <string name="title">G520 最小 MVP</string>
+    <string name="pill_offline">未连接</string>
+    <string name="pill_scanning">正在搜索眼镜…</string>
+    <string name="pill_connecting">正在连接…</string>
+    <string name="pill_online">已连接眼镜</string>
+
+    <string name="connect">连接眼镜</string>
+    <string name="disconnect">断开</string>
+    <string name="cancel">取消</string>
+
+    <string name="section_ble">① 蓝牙连接</string>
+    <string name="section_service">② 流媒体服务</string>
+    <string name="section_photo">③ 照片组</string>
+    <string name="section_eeg">④ 脑电参数（UDP）</string>
+    <string name="section_log">运行日志</string>
+
+    <string name="ble_idle">未连接。点「连接眼镜」按上面的名称扫描。</string>
+    <string name="ble_name_label">广播名（包含匹配，不区分大小写）</string>
+    <string name="ble_name_hint">眼镜广播名</string>
+    <string name="service_idle">连接成功后自动请求 startWifiService。</string>
+    <string name="service_start">启动流媒体服务</string>
+    <string name="service_restart">重新启动服务</string>
+    <string name="photo_idle">连接并拿到服务地址后请求照片组。</string>
+    <string name="photo_fetch">获取照片组</string>
+    <string name="notify_auto">下载完成后通知眼镜（BLE 回执）</string>
+    <string name="notify_test">发送通知（测试）</string>
+    <string name="concurrency_label">并发数</string>
+    <string name="concurrency_hint">1–4，默认 4</string>
+    <string name="eeg_endpoint_idle">未开始 · 点击下方按钮绑定端口</string>
+    <string name="eeg_push_hint">眼镜主动推向本机，App 不发送任何 UDP 请求</string>
+    <string name="eeg_start">开始采集</string>
+    <string name="eeg_stop">停止采集</string>
+    <string name="log_copy">复制日志</string>
+    <string name="log_clear">清空</string>
+    <string name="log_copied">日志已复制</string>
+    <string name="need_connect">请先连接眼镜</string>
+    <string name="disconnected">连接已断开</string>
+    <string name="fail_not_found">未找到目标眼镜</string>
+    <string name="fail_timeout">连接超时</string>
+    <string name="fail_bt_off">蓝牙未开启</string>
+    <string name="permission_title">需要蓝牙与附近设备权限</string>
+    <string name="permission_body">用于搜索并连接 AR 眼镜。权限被拒后无法连接，可稍后在系统设置里开启。</string>
+    <string name="later">稍后</string>
+    <string name="go_settings">去设置</string>
+    <string name="retry">重试</string>
+</resources>

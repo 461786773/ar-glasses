@@ -1,0 +1,12 @@
+image,score,gate_pass,gate_reasons,blocked_laplacian,tenengrad,dark_ratio,bright_ratio,motion_penalty,effective_fraction,fallback
+A_orig,0.7492,True,,52.19,6475.37,0.0704,0.0348,0.6706,0.7083,False
+B_orig,0.7692,True,,15.87,503.72,0.0101,0.0729,0.1851,0.7083,False
+C_orig,0.9896,True,,335.15,5832.21,0.0522,0.0000,0.0000,0.7083,False
+D_orig,0.0807,False,severe_dark,225.37,4359.88,0.9621,0.0009,0.0000,0.7083,False
+E_orig,0.6419,True,,2.58,3281.56,0.0053,0.0000,0.0245,0.7083,False
+synthetic_white,0.0000,False,severe_bright,0.00,0.00,0.0000,1.0000,0.0000,1.0000,False
+synthetic_black,0.0000,False,severe_dark,0.00,0.00,1.0000,0.0000,0.0000,1.0000,False
+synthetic_gray,0.2000,True,,0.00,0.00,0.0000,0.0000,0.0000,1.0000,False
+synthetic_checker,0.5003,True,,65312.80,324800.08,0.5000,0.5000,0.9989,1.0000,False
+A_overexposed,0.8101,True,,69.36,3662.79,0.0000,0.3167,0.3806,0.7083,False
+A_underexposed,0.0237,False,severe_dark,0.50,12.02,1.0000,0.0000,0.5867,0.7083,False

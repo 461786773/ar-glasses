@@ -1,0 +1,16 @@
+{
+  "file": "EEG_20261204_018.jpg",
+  "size": 1353987,
+  "fromJson": true,
+  "parsedAt": 1796377696693,
+  "media_id": 79,
+  "photo_id": "20261204_018",
+  "path": "eeg_20261204\/EEG_20261204_018.jpg",
+  "emotion": 95,
+  "timestamp_ms": 1796375459000,
+  "lat": null,
+  "lon": null,
+  "gpsFromJson": true,
+  "raw": "{\"id\":\"20261204_018\",\"path\":\"eeg_20261204\\\/EEG_20261204_018.jpg\",\"emotion\":95,\"timestamp\":\"2026-12-04 17:10:59\",\"gps\":{\"lat\":null,\"lon\":null}}",
+  "warnings": []
+}

@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.gradle/
+**/build/
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# GitHub rejects files over 100MB; these are local caches and an extracted APK.
+gradle-8.9-wrapper.zip
+gradle-modules-2-cache.zip
+_extract_preview/

@@ -1,0 +1,33 @@
+{
+ "saved_at": "2026-12-09 10:58:12",
+ "train_dataset": "D:\\脑电项目\\BiAi\\测试数据\\拍照测试\\jilipic",
+ "models": {
+  "quality_clf.pth": {
+   "bytes": 6213655,
+   "mtime": "2026-12-08 20:46:18"
+  },
+  "quality_clf_B.pth": {
+   "bytes": 6284115,
+   "mtime": "2026-12-09 10:23:20"
+  },
+  "quality_clf_D.pth": {
+   "bytes": 6217481,
+   "mtime": "2026-12-09 10:25:06"
+  },
+  "event_head.pth": {
+   "bytes": 724701,
+   "mtime": "2026-12-08 21:12:33"
+  },
+  "tuned_params.json": {
+   "bytes": 53,
+   "mtime": "2026-12-08 21:12:42"
+  }
+ },
+ "metrics": {
+  "quality_val_acc": 0.932,
+  "quality_label_agreement": 0.974,
+  "event_pair_f1_insample": 1.0,
+  "event_loeo_f1": 0.366
+ },
+ "usage": "pipeline.py --quality-algo {base|B|D} 选择阶段1.5 质量模型(缺省/缺失回退 quality_clf.pth) + event_head.pth/tuned_params.json(阶段2)"
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  仅 debug 包生效的清单覆盖。
+
+  `CastActivity` 在正式包里 `exported=false`（只有首页能进）。调试时需要从命令行
+  直接打开它、并带上 cast_host 参数做协议联调，因此只在这里放开。
+
+  release 构建不包含这个文件，对外仍不可外部启动。
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application>
+
+        <activity
+            android:name=".ui.cast.CastActivity"
+            android:exported="true"
+            tools:replace="android:exported" />
+    </application>
+</manifest>

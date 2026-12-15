@@ -1,0 +1,119 @@
+{
+ "schema": "g520.photo-qc/v1",
+ "algo": "D",
+ "models": {
+  "quality": "quality_d.onnx",
+  "embed": "embed.onnx",
+  "event_head": "event_head.onnx"
+ },
+ "inputs": {
+  "image": "images",
+  "metrics": "metrics",
+  "embedding": "embedding"
+ },
+ "sizes": {
+  "quality": 192,
+  "embed": 224,
+  "long_edge": 800
+ },
+ "classical_thresholds": {
+  "grad95": 24.0,
+  "lap": 32.0,
+  "mean_lo": 50.0,
+  "mean_hi": 200.0,
+  "over": 0.01,
+  "edges": 0.005,
+  "texture": 4.0,
+  "entropy": 5.0,
+  "std_low": 15.0,
+  "noise": 0.8,
+  "std_cap": 25.0,
+  "aniso": 12.0,
+  "aniso_bm": 130.0,
+  "review_grad95": 57.0,
+  "review_lap": 64.0
+ },
+ "fusion_thresholds": {
+  "p_blur_reject": 0.4,
+  "p_blur_uncertain": 0.24,
+  "p_mid_review": 0.4,
+  "p_sharp_confident": 0.4
+ },
+ "cluster": {
+  "cos_thr": 0.54,
+  "session_gap_ms": 900000,
+  "max_session_photos": 300,
+  "max_event_span_ms": 7200000
+ },
+ "metrics": {
+  "keys": [
+   "grad95",
+   "lap_var",
+   "tenengrad",
+   "mean_l",
+   "std_l",
+   "over",
+   "under",
+   "entropy",
+   "edges",
+   "texture",
+   "colorfulness",
+   "noise_ratio",
+   "aniso",
+   "block_med",
+   "sharp_frac",
+   "fine",
+   "bpp"
+  ],
+  "log_keys": [
+   "aniso",
+   "block_med",
+   "bpp",
+   "colorfulness",
+   "fine",
+   "grad95",
+   "lap_var",
+   "noise_ratio",
+   "tenengrad",
+   "texture"
+  ],
+  "met_mean": [
+   4.418159484863281,
+   4.694060802459717,
+   7.483931541442871,
+   115.43099975585938,
+   46.58037567138672,
+   0.0,
+   0.01044697966426611,
+   6.952816009521484,
+   0.05434804409742355,
+   2.0320932865142822,
+   3.253983736038208,
+   0.17890594899654388,
+   0.9805620908737183,
+   4.196164608001709,
+   0.671502947807312,
+   0.025265391916036606,
+   0.9845132231712341
+  ],
+  "met_std": [
+   0.812968909740448,
+   1.21271812915802,
+   1.453686237335205,
+   21.178789138793945,
+   15.571126937866211,
+   1.0,
+   0.03782738745212555,
+   0.699466347694397,
+   0.06632272154092789,
+   0.5195445418357849,
+   0.7203465104103088,
+   0.16579243540763855,
+   0.3718002736568451,
+   0.8861759305000305,
+   0.3398381471633911,
+   0.028414703905582428,
+   0.12398872524499893
+  ]
+ }
+}

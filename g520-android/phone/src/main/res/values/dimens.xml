@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="page_margin">16dp</dimen>
+    <dimen name="card_radius">20dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="card_gap">12dp</dimen>
+    <!--
+      两张卡片表头的统一高度。
+
+      脑电表头只有 15sp 标题 + 12sp 单位，情绪表头还有 22sp 的大号数值；
+      不设下限时两者自然高度差约 10dp，导致下方两张图的起始 y 不同、
+      高度也不一致（实测 410px vs 388px）。统一到 32dp 后两图完全对齐。
+    -->
+    <dimen name="card_header_min_height">32dp</dimen>
+    <dimen name="app_bar_height">64dp</dimen>
+    <dimen name="button_height">42dp</dimen>
+    <dimen name="thumb_size">112dp</dimen>
+    <dimen name="thumb_gap">12dp</dimen>
+    <dimen name="thumb_radius">12dp</dimen>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 相册列数：竖屏手机 3 列 -->
+    <integer name="album_span_count">3</integer>
+</resources>

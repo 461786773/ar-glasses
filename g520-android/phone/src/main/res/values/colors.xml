@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 背景与文字 -->
+    <color name="surface">#FEF7FF</color>
+    <color name="on_surface">#1D1B20</color>
+    <color name="on_surface_variant">#49454F</color>
+
+    <!-- 容器 -->
+    <color name="surface_container">#F7F2FA</color>
+    <color name="surface_container_high">#ECE6F0</color>
+    <color name="surface_container_low">#F3EDF7</color>
+    <color name="surface_variant">#E6E0E9</color>
+    <color name="inverse_surface">#322F35</color>
+
+    <!-- 主色与强调 -->
+    <color name="primary">#6750A4</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#EADDFF</color>
+    <color name="on_primary_container">#21005D</color>
+    <color name="accent_teal">#1F7A6B</color>
+
+    <!-- 眼镜模式入口：青绿容器，与相册的紫色区分开 -->
+    <color name="cast_container">#D7E8E3</color>
+    <color name="on_cast_container">#0E3B33</color>
+
+    <!-- 连接状态 -->
+    <color name="online_container">#E3F3E6</color>
+    <color name="online_text">#14532D</color>
+    <color name="online_dot">#1E7A3C</color>
+    <color name="offline_container">#E6E0E9</color>
+    <color name="offline_text">#49454F</color>
+    <color name="offline_dot">#8A858C</color>
+
+    <!-- 错误 -->
+    <color name="error">#B3261E</color>
+    <color name="error_container">#F9DEDC</color>
+    <color name="on_error_container">#410E0B</color>
+
+    <!-- 描边与遮罩 -->
+    <color name="outline">#CAC4D0</color>
+    <color name="outline_variant">#79747E</color>
+    <color name="chart_grid">#3879747E</color>
+    <color name="scrim">#73000000</color>
+
+    <!-- 大图 -->
+    <color name="viewer_background">#000000</color>
+    <color name="viewer_text">#FFFFFF</color>
+    <color name="viewer_text_dim">#B9B4BD</color>
+    <color name="chart_icon">#8A858C</color>
+</resources>

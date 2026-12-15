@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  自适应图标：minSdk 28，所有目标机型都走这一份。
+
+  两层都用同一张图：
+  - background 铺满 108dp，作用是在前景缩到 92% 之后，边缘仍是同一条渐变
+  - foreground 缩到 92%，让脑电图的左右两端留在 72dp 安全区内，不被 mask 切掉
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/ic_launcher_background" />
+    <foreground android:drawable="@drawable/ic_launcher_foreground" />
+</adaptive-icon>

@@ -1,0 +1,66 @@
+/*
+ * 可被宿主工程直接 include 的 Android Library 模块。
+ *
+ * 宿主 settings.gradle / settings.gradle.kts 增加：
+ *
+ *   include ':biai-glasses'
+ *   project(':biai-glasses').projectDir = new File(rootDir, 'android-src')
+ *   // 若本目录已拷贝为工程内 modules/biai-glasses，则改成对应路径
+ *
+ * 宿主 app/build.gradle 增加：
+ *
+ *   implementation project(':biai-glasses')
+ *
+ * 必需仓库（settings 或根 build 中）：mavenCentral()
+ *
+ * OpenCV 已通过 api 传递给宿主，宿主无需再手写 OpenCV 依赖。
+ * 启动时宿主仍需调用：OpenCVLoader.initLocal()
+ *
+ * ONNX Runtime 可选：本库用反射加载，不编进 compile classpath。
+ * 若要用真实 CLIP，宿主自行添加：
+ *   implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.17.0'
+ * 并把模型放到 assets/clip_vit_b32_laion2b.onnx
+ */
+
+plugins {
+    id 'com.android.library'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.biai.glasses'
+    // srcDirs 用模块根目录时，必须把产物挪开，否则 Gradle 8 会报任务隐式依赖并中止 assemble
+    buildDir = file("$rootDir/build/biai-glasses")
+    compileSdk 34
+
+    defaultConfig {
+        minSdk 27
+        consumerProguardFiles 'consumer-rules.pro'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+
+    // 保持现有 com/biai/... 布局，不必迁到 src/main/java
+    sourceSets {
+        main {
+            java {
+                srcDirs = ['.']
+                exclude 'build/**'
+            }
+            manifest.srcFile 'AndroidManifest.xml'
+        }
+    }
+}
+
+dependencies {
+    // 官方 Maven 坐标是 org.opencv:opencv（不是 opencv-android）
+    // api：宿主 compile 时自动带上 OpenCV，避免「漏加依赖」被报成编译错误
+    api 'org.opencv:opencv:4.10.0'
+}

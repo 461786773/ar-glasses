@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 横屏且宽度 ≥ 600 dp：6 列（参照平板稿 P07 的 176 dp 缩略图） -->
+    <integer name="album_span_count">6</integer>
+</resources>

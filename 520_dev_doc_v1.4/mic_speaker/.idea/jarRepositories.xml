@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="RemoteRepositoriesConfiguration">
+    <remote-repository>
+      <option name="id" value="central" />
+      <option name="name" value="Maven Central repository" />
+      <option name="url" value="https://repo1.maven.org/maven2" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="jboss.community" />
+      <option name="name" value="JBoss Community repository" />
+      <option name="url" value="https://repository.jboss.org/nexus/content/repositories/public/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="bad78031-984c-4d42-ae7a-5913ea410b56" />
+      <option name="name" value="bad78031-984c-4d42-ae7a-5913ea410b56" />
+      <option name="url" value="https://maven.aliyun.com/repository/google" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="b32d6f2b-3a3a-4f84-be75-ff14bb6514f9" />
+      <option name="name" value="b32d6f2b-3a3a-4f84-be75-ff14bb6514f9" />
+      <option name="url" value="https://maven.aliyun.com/repository/jcenter" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="91708832-6250-442a-8ab0-0e4eafdc0f41" />
+      <option name="name" value="91708832-6250-442a-8ab0-0e4eafdc0f41" />
+      <option name="url" value="https://maven.aliyun.com/repository/public" />
+    </remote-repository>
+  </component>
+</project>

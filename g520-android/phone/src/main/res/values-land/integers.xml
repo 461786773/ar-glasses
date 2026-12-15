@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 横屏手机（宽度不足 600 dp）仍用 4 列，避免缩略图过小 -->
+    <integer name="album_span_count">4</integer>
+</resources>

@@ -1,0 +1,21 @@
+{
+  "hash_deterministic": true,
+  "hash_positive_max": 132,
+  "hash_positive_over_31": 5,
+  "hash_positive_total": 35,
+  "hash_negative_min": 111,
+  "hash_negative_false_recall": 0,
+  "ssim_kotlin_range": [
+    0.4003,
+    3.565
+  ],
+  "ssim_standard_range": [
+    0.0622,
+    1.0
+  ],
+  "ssim_max_abs_diff": 2.8525,
+  "detect_tp": 15,
+  "detect_fn": 0,
+  "detect_fp": 0,
+  "detect_negatives": 21
+}

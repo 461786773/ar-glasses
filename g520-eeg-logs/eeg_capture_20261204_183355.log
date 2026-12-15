@@ -1,0 +1,709 @@
+--------- beginning of system
+--------- beginning of main
+12-04 18:30:00.137 I/G520Eeg ( 6767): [result] #199 seq=5357 emotion=75 confidence=59 artifact=1 quality=25
+12-04 18:30:01.165 D/G520Eeg ( 6767): [raw] #400 seq=10763 rate=512Hz samples=256 last=27.0 total=102400 lost=1
+12-04 18:30:01.166 I/G520Eeg ( 6767): [result] #200 seq=5358 emotion=71 confidence=52 artifact=1 quality=25
+12-04 18:30:01.166 D/G520Eeg ( 6767): [stats] raw=400 result=200 valid=134 samples=102400 bad=0 lost=1 rate=512Hz
+12-04 18:30:02.183 I/G520Eeg ( 6767): [result] #201 seq=5359 emotion=39 confidence=50 artifact=1 quality=25
+12-04 18:30:03.106 I/G520Eeg ( 6767): [result] #202 seq=5360 emotion=35 confidence=50 artifact=1 quality=54
+12-04 18:30:03.617 D/G520Eeg ( 6767): [raw] #405 seq=10768 rate=512Hz samples=256 last=26.0 total=103680 lost=1
+12-04 18:30:04.130 I/G520Eeg ( 6767): [result] #203 seq=5361 emotion=67 confidence=50 artifact=1 quality=25
+12-04 18:30:05.153 I/G520Eeg ( 6767): [result] #204 seq=5362 emotion=72 confidence=54 artifact=1 quality=54
+12-04 18:30:06.177 D/G520Eeg ( 6767): [raw] #410 seq=10773 rate=512Hz samples=256 last=27.0 total=104960 lost=1
+12-04 18:30:06.178 I/G520Eeg ( 6767): [result] #205 seq=5363 emotion=58 confidence=50 artifact=1 quality=25
+12-04 18:30:07.101 I/G520Eeg ( 6767): [result] #206 seq=5364 emotion=70 confidence=50 artifact=1 quality=54
+12-04 18:30:08.125 I/G520Eeg ( 6767): [result] #207 seq=5365 emotion=82 confidence=71 artifact=1 quality=25
+12-04 18:30:08.645 D/G520Eeg ( 6767): [raw] #415 seq=10778 rate=512Hz samples=256 last=26.0 total=106240 lost=1
+12-04 18:30:09.146 I/G520Eeg ( 6767): [result] #208 seq=5366 emotion=75 confidence=59 artifact=1 quality=25
+12-04 18:30:10.100 I/G520Eeg ( 6767): [result] #209 seq=5367 emotion=75 confidence=59 artifact=1 quality=54
+12-04 18:30:11.095 D/G520Eeg ( 6767): [raw] #420 seq=10783 rate=512Hz samples=256 last=26.0 total=107520 lost=1
+12-04 18:30:11.105 I/G520Eeg ( 6767): [result] #210 seq=5368 emotion=64 confidence=50 artifact=1 quality=25
+12-04 18:30:11.105 D/G520Eeg ( 6767): [stats] raw=420 result=210 valid=144 samples=107520 bad=0 lost=1 rate=512Hz
+12-04 18:30:12.221 I/G520Eeg ( 6767): [result] #211 seq=5369 emotion=73 confidence=55 artifact=1 quality=54
+12-04 18:30:13.119 I/G520Eeg ( 6767): [result] #212 seq=5370 emotion=75 confidence=59 artifact=1 quality=25
+12-04 18:30:13.553 D/G520Eeg ( 6767): [raw] #425 seq=10788 rate=512Hz samples=256 last=26.0 total=108800 lost=1
+12-04 18:30:14.103 I/G520Eeg ( 6767): [result] #213 seq=5371 emotion=75 confidence=59 artifact=1 quality=54
+12-04 18:30:15.113 I/G520Eeg ( 6767): [result] #214 seq=5372 emotion=81 confidence=70 artifact=1 quality=25
+12-04 18:30:16.113 D/G520Eeg ( 6767): [raw] #430 seq=10793 rate=512Hz samples=256 last=27.0 total=110080 lost=1
+12-04 18:30:16.114 I/G520Eeg ( 6767): [result] #215 seq=5373 emotion=83 confidence=73 artifact=1 quality=25
+12-04 18:30:17.110 I/G520Eeg ( 6767): [result] #216 seq=5374 emotion=70 confidence=50 artifact=1 quality=54
+12-04 18:30:18.113 I/G520Eeg ( 6767): [result] #217 seq=5375 emotion=67 confidence=50 artifact=1 quality=25
+12-04 18:30:18.567 D/G520Eeg ( 6767): [raw] #435 seq=10798 rate=512Hz samples=256 last=27.0 total=111360 lost=1
+12-04 18:30:19.117 I/G520Eeg ( 6767): [result] #218 seq=5376 emotion=63 confidence=50 artifact=1 quality=54
+12-04 18:30:20.115 I/G520Eeg ( 6767): [result] #219 seq=5377 emotion=75 confidence=59 artifact=1 quality=25
+12-04 18:30:21.029 D/G520Eeg ( 6767): [raw] #440 seq=10803 rate=512Hz samples=256 last=27.0 total=112640 lost=1
+12-04 18:30:21.117 I/G520Eeg ( 6767): [result] #220 seq=5378 emotion=74 confidence=57 artifact=1 quality=54
+12-04 18:30:21.117 D/G520Eeg ( 6767): [stats] raw=440 result=220 valid=154 samples=112640 bad=0 lost=1 rate=512Hz
+12-04 18:30:22.115 I/G520Eeg ( 6767): [result] #221 seq=5379 emotion=95 confidence=95 artifact=1 quality=25
+12-04 18:30:23.122 I/G520Eeg ( 6767): [result] #222 seq=5380 emotion=91 confidence=88 artifact=1 quality=54
+12-04 18:30:23.589 D/G520Eeg ( 6767): [raw] #445 seq=10808 rate=512Hz samples=256 last=-370.0 total=113920 lost=1
+12-04 18:30:24.122 I/G520Eeg ( 6767): [result] #223 seq=5381 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:30:25.125 I/G520Eeg ( 6767): [result] #224 seq=5382 emotion=76 confidence=61 artifact=1 quality=25
+12-04 18:30:26.048 D/G520Eeg ( 6767): [raw] #450 seq=10813 rate=512Hz samples=256 last=27.0 total=115200 lost=1
+12-04 18:30:26.117 I/G520Eeg ( 6767): [result] #225 seq=5383 emotion=79 confidence=66 artifact=1 quality=25
+12-04 18:30:27.125 I/G520Eeg ( 6767): [result] #226 seq=5384 emotion=72 confidence=54 artifact=1 quality=25
+12-04 18:30:28.119 I/G520Eeg ( 6767): [result] #227 seq=5385 emotion=77 confidence=63 artifact=1 quality=54
+12-04 18:30:28.501 D/G520Eeg ( 6767): [raw] #455 seq=10818 rate=512Hz samples=256 last=8.0 total=116480 lost=1
+12-04 18:30:29.129 I/G520Eeg ( 6767): [result] #228 seq=5386 emotion=94 confidence=93 artifact=1 quality=54
+12-04 18:30:30.121 I/G520Eeg ( 6767): [result] #229 seq=5387 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:30:31.061 D/G520Eeg ( 6767): [raw] #460 seq=10823 rate=512Hz samples=256 last=27.0 total=117760 lost=1
+12-04 18:30:31.121 I/G520Eeg ( 6767): [result] #230 seq=5388 emotion=82 confidence=71 artifact=1 quality=54
+12-04 18:30:31.122 D/G520Eeg ( 6767): [stats] raw=460 result=230 valid=164 samples=117760 bad=0 lost=1 rate=512Hz
+12-04 18:30:32.122 I/G520Eeg ( 6767): [result] #231 seq=5389 emotion=92 confidence=89 artifact=1 quality=25
+12-04 18:30:33.125 I/G520Eeg ( 6767): [result] #232 seq=5390 emotion=72 confidence=54 artifact=1 quality=54
+12-04 18:30:33.521 D/G520Eeg ( 6767): [raw] #465 seq=10828 rate=512Hz samples=256 last=-19.0 total=119040 lost=1
+12-04 18:30:34.129 I/G520Eeg ( 6767): [result] #233 seq=5391 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:30:35.121 I/G520Eeg ( 6767): [result] #234 seq=5392 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:30:35.981 D/G520Eeg ( 6767): [raw] #470 seq=10833 rate=512Hz samples=256 last=27.0 total=120320 lost=1
+12-04 18:30:36.125 I/G520Eeg ( 6767): [result] #235 seq=5393 emotion=83 confidence=73 artifact=1 quality=25
+12-04 18:30:37.126 I/G520Eeg ( 6767): [result] #236 seq=5394 emotion=82 confidence=71 artifact=1 quality=25
+12-04 18:30:38.129 I/G520Eeg ( 6767): [result] #237 seq=5395 emotion=80 confidence=68 artifact=1 quality=54
+12-04 18:30:38.537 D/G520Eeg ( 6767): [raw] #475 seq=10838 rate=512Hz samples=256 last=54.0 total=121600 lost=1
+12-04 18:30:39.127 D/G520Eeg ( 6767): [result] #238 seq=5396 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=67
+12-04 18:30:40.124 D/G520Eeg ( 6767): [result] #239 seq=5397 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=68
+12-04 18:30:40.994 D/G520Eeg ( 6767): [raw] #480 seq=10843 rate=512Hz samples=256 last=27.0 total=122880 lost=1
+12-04 18:30:41.125 D/G520Eeg ( 6767): [result] #240 seq=5398 valid=false (emotion/confidence/artifact 均为 null) quality=54 无效包累计=69
+12-04 18:30:41.125 D/G520Eeg ( 6767): [stats] raw=480 result=240 valid=171 samples=122880 bad=0 lost=1 rate=512Hz
+12-04 18:30:42.129 I/G520Eeg ( 6767): [result] #241 seq=5399 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:30:43.129 D/G520Eeg ( 6767): [result] #242 seq=5400 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=70
+12-04 18:30:43.453 D/G520Eeg ( 6767): [raw] #485 seq=10848 rate=512Hz samples=256 last=-1079.0 total=124160 lost=1
+12-04 18:30:44.124 D/G520Eeg ( 6767): [result] #243 seq=5401 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=71
+12-04 18:30:45.125 D/G520Eeg ( 6767): [result] #244 seq=5402 valid=false (emotion/confidence/artifact 均为 null) quality=55 无效包累计=72
+12-04 18:30:45.909 D/G520Eeg ( 6767): [raw] #490 seq=10853 rate=512Hz samples=256 last=-934.0 total=125440 lost=1
+12-04 18:30:46.216 D/G520Eeg ( 6767): [result] #245 seq=5403 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=73
+12-04 18:30:47.125 D/G520Eeg ( 6767): [result] #246 seq=5404 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=74
+12-04 18:30:48.122 D/G520Eeg ( 6767): [result] #247 seq=5405 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=75
+12-04 18:30:48.385 D/G520Eeg ( 6767): [raw] #495 seq=10858 rate=512Hz samples=256 last=26.0 total=126720 lost=1
+12-04 18:30:49.129 D/G520Eeg ( 6767): [result] #248 seq=5406 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=76
+12-04 18:30:50.125 D/G520Eeg ( 6767): [result] #249 seq=5407 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=77
+12-04 18:30:50.930 D/G520Eeg ( 6767): [raw] #500 seq=10863 rate=512Hz samples=256 last=27.0 total=128000 lost=1
+12-04 18:30:51.124 D/G520Eeg ( 6767): [result] #250 seq=5408 valid=false (emotion/confidence/artifact 均为 null) quality=51 无效包累计=78
+12-04 18:30:51.124 D/G520Eeg ( 6767): [stats] raw=500 result=250 valid=172 samples=128000 bad=0 lost=1 rate=512Hz
+12-04 18:30:52.139 I/G520Eeg ( 6767): [result] #251 seq=5409 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:30:53.135 D/G520Eeg ( 6767): [result] #252 seq=5410 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=79
+12-04 18:30:53.390 D/G520Eeg ( 6767): [raw] #505 seq=10868 rate=512Hz samples=256 last=-37.0 total=129280 lost=1
+12-04 18:30:54.134 D/G520Eeg ( 6767): [result] #253 seq=5411 valid=false (emotion/confidence/artifact 均为 null) quality=51 无效包累计=80
+12-04 18:30:55.130 I/G520Eeg ( 6767): [result] #254 seq=5412 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:30:56.089 D/G520Eeg ( 6767): [raw] #510 seq=10873 rate=512Hz samples=256 last=27.0 total=130560 lost=1
+12-04 18:30:56.137 I/G520Eeg ( 6767): [result] #255 seq=5413 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:30:57.133 D/G520Eeg ( 6767): [result] #256 seq=5414 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=81
+12-04 18:30:58.201 D/G520Eeg ( 6767): [result] #257 seq=5415 valid=false (emotion/confidence/artifact 均为 null) quality=51 无效包累计=82
+12-04 18:30:58.354 D/G520Eeg ( 6767): [raw] #515 seq=10878 rate=512Hz samples=256 last=19.0 total=131840 lost=1
+12-04 18:30:59.225 I/G520Eeg ( 6767): [result] #258 seq=5416 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:31:00.139 I/G520Eeg ( 6767): [result] #259 seq=5417 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:31:01.068 D/G520Eeg ( 6767): [raw] #520 seq=10883 rate=512Hz samples=256 last=27.0 total=133120 lost=1
+12-04 18:31:01.165 I/G520Eeg ( 6767): [result] #260 seq=5418 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:31:01.165 D/G520Eeg ( 6767): [stats] raw=520 result=260 valid=178 samples=133120 bad=0 lost=1 rate=512Hz
+12-04 18:31:02.131 I/G520Eeg ( 6767): [result] #261 seq=5419 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:31:03.233 I/G520Eeg ( 6767): [result] #262 seq=5420 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:31:03.333 D/G520Eeg ( 6767): [raw] #525 seq=10888 rate=512Hz samples=256 last=-9.0 total=134400 lost=1
+12-04 18:31:04.136 D/G520Eeg ( 6767): [result] #263 seq=5421 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=83
+12-04 18:31:05.161 D/G520Eeg ( 6767): [result] #264 seq=5422 valid=false (emotion/confidence/artifact 均为 null) quality=51 无效包累计=84
+12-04 18:31:05.823 D/G520Eeg ( 6767): [raw] #530 seq=10893 rate=512Hz samples=256 last=27.0 total=135680 lost=1
+12-04 18:31:06.184 I/G520Eeg ( 6767): [result] #265 seq=5423 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:31:07.215 I/G520Eeg ( 6767): [result] #266 seq=5424 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:31:08.247 I/G520Eeg ( 6767): [result] #267 seq=5425 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:31:08.309 D/G520Eeg ( 6767): [raw] #535 seq=10898 rate=512Hz samples=256 last=-19.0 total=136960 lost=1
+12-04 18:31:09.157 I/G520Eeg ( 6767): [result] #268 seq=5426 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:31:10.203 I/G520Eeg ( 6767): [result] #269 seq=5427 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:31:10.898 D/G520Eeg ( 6767): [raw] #540 seq=10903 rate=512Hz samples=256 last=27.0 total=138240 lost=1
+12-04 18:31:11.215 D/G520Eeg ( 6767): [result] #270 seq=5428 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=85
+12-04 18:31:11.215 D/G520Eeg ( 6767): [stats] raw=540 result=270 valid=185 samples=138240 bad=0 lost=1 rate=512Hz
+12-04 18:31:12.335 D/G520Eeg ( 6767): [result] #271 seq=5429 valid=false (emotion/confidence/artifact 均为 null) quality=51 无效包累计=86
+12-04 18:31:13.256 D/G520Eeg ( 6767): [result] #272 seq=5430 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=87
+12-04 18:31:13.289 D/G520Eeg ( 6767): [raw] #545 seq=10908 rate=512Hz samples=256 last=-38.0 total=139520 lost=1
+12-04 18:31:14.175 D/G520Eeg ( 6767): [result] #273 seq=5431 valid=false (emotion/confidence/artifact 均为 null) quality=51 无效包累计=88
+12-04 18:31:15.198 I/G520Eeg ( 6767): [result] #274 seq=5432 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:31:15.916 D/G520Eeg ( 6767): [raw] #550 seq=10913 rate=512Hz samples=256 last=26.0 total=140800 lost=1
+12-04 18:31:16.224 D/G520Eeg ( 6767): [result] #275 seq=5433 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=89
+12-04 18:31:17.249 D/G520Eeg ( 6767): [result] #276 seq=5434 valid=false (emotion/confidence/artifact 均为 null) quality=51 无效包累计=90
+12-04 18:31:18.168 I/G520Eeg ( 6767): [result] #277 seq=5435 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:31:18.277 D/G520Eeg ( 6767): [raw] #555 seq=10918 rate=512Hz samples=256 last=-53.0 total=142080 lost=1
+12-04 18:31:19.197 I/G520Eeg ( 6767): [result] #278 seq=5436 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:31:20.225 I/G520Eeg ( 6767): [result] #279 seq=5437 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:31:20.827 D/G520Eeg ( 6767): [raw] #560 seq=10923 rate=512Hz samples=256 last=27.0 total=143360 lost=1
+12-04 18:31:21.240 I/G520Eeg ( 6767): [result] #280 seq=5438 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:31:21.241 D/G520Eeg ( 6767): [stats] raw=560 result=280 valid=190 samples=143360 bad=0 lost=1 rate=512Hz
+12-04 18:31:22.171 I/G520Eeg ( 6767): [result] #281 seq=5439 emotion=95 confidence=95 artifact=1 quality=51
+12-04 18:31:23.189 D/G520Eeg ( 6767): [result] #282 seq=5440 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=91
+12-04 18:31:23.252 D/G520Eeg ( 6767): [raw] #565 seq=10928 rate=512Hz samples=256 last=-353.0 total=144640 lost=1
+12-04 18:31:24.211 D/G520Eeg ( 6767): [result] #283 seq=5441 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=92
+12-04 18:31:25.237 D/G520Eeg ( 6767): [result] #284 seq=5442 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=93
+12-04 18:31:25.850 D/G520Eeg ( 6767): [raw] #570 seq=10933 rate=512Hz samples=256 last=752.0 total=145920 lost=1
+12-04 18:31:26.261 D/G520Eeg ( 6767): [result] #285 seq=5443 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=94
+12-04 18:31:27.188 D/G520Eeg ( 6767): [result] #286 seq=5444 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=95
+12-04 18:31:28.201 D/G520Eeg ( 6767): [result] #287 seq=5445 valid=false (emotion/confidence/artifact 均为 null) quality=55 无效包累计=96
+12-04 18:31:28.235 D/G520Eeg ( 6767): [raw] #575 seq=10938 rate=512Hz samples=256 last=267.0 total=147200 lost=1
+12-04 18:31:29.232 I/G520Eeg ( 6767): [result] #288 seq=5446 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:31:30.254 I/G520Eeg ( 6767): [result] #289 seq=5447 emotion=86 confidence=79 artifact=1 quality=25
+12-04 18:31:30.766 D/G520Eeg ( 6767): [raw] #580 seq=10943 rate=512Hz samples=256 last=249.0 total=148480 lost=1
+12-04 18:31:31.174 I/G520Eeg ( 6767): [result] #290 seq=5448 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:31:31.174 D/G520Eeg ( 6767): [stats] raw=580 result=290 valid=194 samples=148480 bad=0 lost=1 rate=512Hz
+12-04 18:31:32.199 I/G520Eeg ( 6767): [result] #291 seq=5449 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:31:33.224 I/G520Eeg ( 6767): [result] #292 seq=5450 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:31:33.225 D/G520Eeg ( 6767): [raw] #585 seq=10948 rate=512Hz samples=256 last=678.0 total=149760 lost=1
+12-04 18:31:34.249 I/G520Eeg ( 6767): [result] #293 seq=5451 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:31:35.277 D/G520Eeg ( 6767): [result] #294 seq=5452 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=97
+12-04 18:31:35.789 D/G520Eeg ( 6767): [raw] #590 seq=10953 rate=512Hz samples=256 last=-2048.0 total=151040 lost=1
+12-04 18:31:36.193 D/G520Eeg ( 6767): [result] #295 seq=5453 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=98
+12-04 18:31:37.217 D/G520Eeg ( 6767): [result] #296 seq=5454 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=99
+12-04 18:31:38.241 D/G520Eeg ( 6767): [result] #297 seq=5455 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=100
+12-04 18:31:38.245 D/G520Eeg ( 6767): [raw] #595 seq=10958 rate=512Hz samples=256 last=-2048.0 total=152320 lost=1
+12-04 18:31:39.269 D/G520Eeg ( 6767): [result] #298 seq=5456 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=101
+12-04 18:31:40.298 D/G520Eeg ( 6767): [result] #299 seq=5457 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=102
+12-04 18:31:40.802 D/G520Eeg ( 6767): [raw] #600 seq=10963 rate=512Hz samples=256 last=-2048.0 total=153600 lost=1
+12-04 18:31:41.212 D/G520Eeg ( 6767): [result] #300 seq=5458 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=103
+12-04 18:31:41.213 D/G520Eeg ( 6767): [stats] raw=601 result=300 valid=197 samples=153856 bad=0 lost=1 rate=512Hz
+12-04 18:31:42.232 D/G520Eeg ( 6767): [result] #301 seq=5459 valid=false (emotion/confidence/artifact 均为 null) quality=55 无效包累计=104
+12-04 18:31:43.257 D/G520Eeg ( 6767): [raw] #605 seq=10968 rate=512Hz samples=256 last=-2048.0 total=154880 lost=1
+12-04 18:31:43.257 I/G520Eeg ( 6767): [result] #302 seq=5460 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:31:44.285 D/G520Eeg ( 6767): [result] #303 seq=5461 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=105
+12-04 18:31:45.210 D/G520Eeg ( 6767): [result] #304 seq=5462 valid=false (emotion/confidence/artifact 均为 null) quality=55 无效包累计=106
+12-04 18:31:45.718 D/G520Eeg ( 6767): [raw] #610 seq=10973 rate=512Hz samples=256 last=-189.0 total=156160 lost=1
+12-04 18:31:46.226 I/G520Eeg ( 6767): [result] #305 seq=5463 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:31:47.258 I/G520Eeg ( 6767): [result] #306 seq=5464 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:31:48.279 D/G520Eeg ( 6767): [raw] #615 seq=10978 rate=512Hz samples=256 last=-138.0 total=157440 lost=1
+12-04 18:31:48.279 I/G520Eeg ( 6767): [result] #307 seq=5465 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:31:49.205 I/G520Eeg ( 6767): [result] #308 seq=5466 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:31:50.224 I/G520Eeg ( 6767): [result] #309 seq=5467 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:31:50.739 D/G520Eeg ( 6767): [raw] #620 seq=10983 rate=512Hz samples=256 last=-229.0 total=158720 lost=1
+12-04 18:31:51.264 I/G520Eeg ( 6767): [result] #310 seq=5468 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:31:51.264 D/G520Eeg ( 6767): [stats] raw=621 result=310 valid=204 samples=158976 bad=0 lost=1 rate=512Hz
+12-04 18:31:52.196 I/G520Eeg ( 6767): [result] #311 seq=5469 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:31:53.197 D/G520Eeg ( 6767): [raw] #625 seq=10988 rate=512Hz samples=256 last=1974.0 total=160000 lost=1
+12-04 18:31:53.204 I/G520Eeg ( 6767): [result] #312 seq=5470 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:31:54.217 I/G520Eeg ( 6767): [result] #313 seq=5471 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:31:55.238 I/G520Eeg ( 6767): [result] #314 seq=5472 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:31:55.753 D/G520Eeg ( 6767): [raw] #630 seq=10993 rate=512Hz samples=256 last=-727.0 total=161280 lost=1
+12-04 18:31:56.208 I/G520Eeg ( 6767): [result] #315 seq=5473 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:31:57.209 D/G520Eeg ( 6767): [result] #316 seq=5474 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=107
+12-04 18:31:58.209 D/G520Eeg ( 6767): [raw] #635 seq=10998 rate=512Hz samples=256 last=1706.0 total=162560 lost=1
+12-04 18:31:58.210 D/G520Eeg ( 6767): [result] #317 seq=5475 valid=false (emotion/confidence/artifact 均为 null) quality=55 无效包累计=108
+12-04 18:31:59.232 I/G520Eeg ( 6767): [result] #318 seq=5476 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:32:00.213 D/G520Eeg ( 6767): [result] #319 seq=5477 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=109
+12-04 18:32:00.665 D/G520Eeg ( 6767): [raw] #640 seq=11003 rate=512Hz samples=256 last=-629.0 total=163840 lost=1
+12-04 18:32:01.207 D/G520Eeg ( 6767): [result] #320 seq=5478 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=110
+12-04 18:32:01.207 D/G520Eeg ( 6767): [stats] raw=641 result=320 valid=210 samples=164096 bad=0 lost=1 rate=512Hz
+12-04 18:32:02.216 D/G520Eeg ( 6767): [result] #321 seq=5479 valid=false (emotion/confidence/artifact 均为 null) quality=55 无效包累计=111
+12-04 18:32:03.129 D/G520Eeg ( 6767): [raw] #645 seq=11008 rate=512Hz samples=256 last=-708.0 total=165120 lost=1
+12-04 18:32:03.210 I/G520Eeg ( 6767): [result] #322 seq=5480 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:32:04.205 I/G520Eeg ( 6767): [result] #323 seq=5481 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:32:05.207 I/G520Eeg ( 6767): [result] #324 seq=5482 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:32:05.680 D/G520Eeg ( 6767): [raw] #650 seq=11013 rate=512Hz samples=256 last=-454.0 total=166400 lost=1
+12-04 18:32:06.222 D/G520Eeg ( 6767): [result] #325 seq=5483 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=112
+12-04 18:32:07.204 D/G520Eeg ( 6767): [result] #326 seq=5484 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=113
+12-04 18:32:08.145 D/G520Eeg ( 6767): [raw] #655 seq=11018 rate=512Hz samples=256 last=-1460.0 total=167680 lost=1
+12-04 18:32:08.221 D/G520Eeg ( 6767): [result] #327 seq=5485 valid=false (emotion/confidence/artifact 均为 null) quality=55 无效包累计=114
+12-04 18:32:09.213 I/G520Eeg ( 6767): [result] #328 seq=5486 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:32:10.222 D/G520Eeg ( 6767): [result] #329 seq=5487 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=115
+12-04 18:32:10.591 D/G520Eeg ( 6767): [raw] #660 seq=11023 rate=512Hz samples=256 last=-1042.0 total=168960 lost=1
+12-04 18:32:11.212 D/G520Eeg ( 6767): [result] #330 seq=5488 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=116
+12-04 18:32:11.212 D/G520Eeg ( 6767): [stats] raw=661 result=330 valid=214 samples=169216 bad=0 lost=1 rate=512Hz
+12-04 18:32:12.208 D/G520Eeg ( 6767): [result] #331 seq=5489 valid=false (emotion/confidence/artifact 均为 null) quality=55 无效包累计=117
+12-04 18:32:13.168 D/G520Eeg ( 6767): [raw] #665 seq=11028 rate=512Hz samples=256 last=1065.0 total=170240 lost=1
+12-04 18:32:13.214 I/G520Eeg ( 6767): [result] #332 seq=5490 emotion=95 confidence=95 artifact=1 quality=55
+12-04 18:32:14.213 D/G520Eeg ( 6767): [result] #333 seq=5491 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=118
+12-04 18:32:15.213 D/G520Eeg ( 6767): [result] #334 seq=5492 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=119
+12-04 18:32:15.619 D/G520Eeg ( 6767): [raw] #670 seq=11033 rate=512Hz samples=256 last=-677.0 total=171520 lost=1
+12-04 18:32:16.216 D/G520Eeg ( 6767): [result] #335 seq=5493 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=120
+12-04 18:32:17.214 D/G520Eeg ( 6767): [result] #336 seq=5494 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=121
+12-04 18:32:18.081 D/G520Eeg ( 6767): [raw] #675 seq=11038 rate=512Hz samples=256 last=-333.0 total=172800 lost=1
+12-04 18:32:18.217 D/G520Eeg ( 6767): [result] #337 seq=5495 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=122
+12-04 18:32:19.217 D/G520Eeg ( 6767): [result] #338 seq=5496 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=123
+12-04 18:32:20.211 D/G520Eeg ( 6767): [result] #339 seq=5497 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=124
+12-04 18:32:20.637 D/G520Eeg ( 6767): [raw] #680 seq=11043 rate=512Hz samples=256 last=-388.0 total=174080 lost=1
+12-04 18:32:21.203 D/G520Eeg ( 6767): [result] #340 seq=5498 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=125
+12-04 18:32:21.204 D/G520Eeg ( 6767): [stats] raw=681 result=340 valid=215 samples=174336 bad=0 lost=1 rate=512Hz
+12-04 18:32:22.214 D/G520Eeg ( 6767): [result] #341 seq=5499 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=126
+12-04 18:32:23.097 D/G520Eeg ( 6767): [raw] #685 seq=11048 rate=512Hz samples=256 last=2047.0 total=175360 lost=1
+12-04 18:32:23.213 D/G520Eeg ( 6767): [result] #342 seq=5500 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=127
+12-04 18:32:24.217 D/G520Eeg ( 6767): [result] #343 seq=5501 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=128
+12-04 18:32:25.217 D/G520Eeg ( 6767): [result] #344 seq=5502 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=129
+12-04 18:32:25.549 D/G520Eeg ( 6767): [raw] #690 seq=11053 rate=512Hz samples=256 last=-475.0 total=176640 lost=1
+12-04 18:32:26.214 D/G520Eeg ( 6767): [result] #345 seq=5503 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=130
+12-04 18:32:27.212 D/G520Eeg ( 6767): [result] #346 seq=5504 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=131
+12-04 18:32:28.113 D/G520Eeg ( 6767): [raw] #695 seq=11058 rate=512Hz samples=256 last=-529.0 total=177920 lost=1
+12-04 18:32:28.205 D/G520Eeg ( 6767): [result] #347 seq=5505 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=132
+12-04 18:32:29.216 D/G520Eeg ( 6767): [result] #348 seq=5506 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=133
+12-04 18:32:30.213 D/G520Eeg ( 6767): [result] #349 seq=5507 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=134
+12-04 18:32:30.573 D/G520Eeg ( 6767): [raw] #700 seq=11063 rate=512Hz samples=256 last=-17.0 total=179200 lost=1
+12-04 18:32:31.208 D/G520Eeg ( 6767): [result] #350 seq=5508 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=135
+12-04 18:32:31.208 D/G520Eeg ( 6767): [stats] raw=701 result=350 valid=215 samples=179456 bad=0 lost=1 rate=512Hz
+12-04 18:32:32.211 D/G520Eeg ( 6767): [result] #351 seq=5509 valid=false (emotion/confidence/artifact 均为 null) quality=55 无效包累计=136
+12-04 18:32:33.127 D/G520Eeg ( 6767): [raw] #705 seq=11068 rate=512Hz samples=256 last=43.0 total=180480 lost=1
+12-04 18:32:33.202 D/G520Eeg ( 6767): [result] #352 seq=5510 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=137
+12-04 18:32:34.207 D/G520Eeg ( 6767): [result] #353 seq=5511 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=138
+12-04 18:32:35.281 D/G520Eeg ( 6767): [result] #354 seq=5512 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=139
+12-04 18:32:35.485 D/G520Eeg ( 6767): [raw] #710 seq=11073 rate=512Hz samples=256 last=54.0 total=181760 lost=1
+12-04 18:32:36.297 D/G520Eeg ( 6767): [result] #355 seq=5513 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=140
+12-04 18:32:37.198 D/G520Eeg ( 6767): [result] #356 seq=5514 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=141
+12-04 18:32:37.967 D/G520Eeg ( 6767): [raw] #715 seq=11078 rate=512Hz samples=256 last=-491.0 total=183040 lost=1
+12-04 18:32:38.243 D/G520Eeg ( 6767): [result] #357 seq=5515 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=142
+12-04 18:32:39.198 D/G520Eeg ( 6767): [result] #358 seq=5516 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=143
+12-04 18:32:40.198 D/G520Eeg ( 6767): [result] #359 seq=5517 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=144
+12-04 18:32:40.497 D/G520Eeg ( 6767): [raw] #720 seq=11083 rate=512Hz samples=256 last=-250.0 total=184320 lost=1
+12-04 18:32:41.198 D/G520Eeg ( 6767): [result] #360 seq=5518 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=145
+12-04 18:32:41.198 D/G520Eeg ( 6767): [stats] raw=721 result=360 valid=215 samples=184576 bad=0 lost=1 rate=512Hz
+12-04 18:32:42.237 D/G520Eeg ( 6767): [result] #361 seq=5519 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=146
+12-04 18:32:43.061 D/G520Eeg ( 6767): [raw] #725 seq=11088 rate=512Hz samples=256 last=385.0 total=185600 lost=1
+12-04 18:32:43.197 D/G520Eeg ( 6767): [result] #362 seq=5520 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=147
+12-04 18:32:44.285 D/G520Eeg ( 6767): [result] #363 seq=5521 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=148
+12-04 18:32:45.197 D/G520Eeg ( 6767): [result] #364 seq=5522 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=149
+12-04 18:32:45.513 D/G520Eeg ( 6767): [raw] #730 seq=11093 rate=512Hz samples=256 last=-502.0 total=186880 lost=1
+12-04 18:32:46.199 D/G520Eeg ( 6767): [result] #365 seq=5523 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=150
+12-04 18:32:47.254 D/G520Eeg ( 6767): [result] #366 seq=5524 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=151
+12-04 18:32:47.970 D/G520Eeg ( 6767): [raw] #735 seq=11098 rate=512Hz samples=256 last=242.0 total=188160 lost=1
+12-04 18:32:48.277 D/G520Eeg ( 6767): [result] #367 seq=5525 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=152
+12-04 18:32:49.196 D/G520Eeg ( 6767): [result] #368 seq=5526 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=153
+12-04 18:32:50.201 D/G520Eeg ( 6767): [result] #369 seq=5527 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=154
+12-04 18:32:50.530 D/G520Eeg ( 6767): [raw] #740 seq=11103 rate=512Hz samples=256 last=199.0 total=189440 lost=1
+12-04 18:32:51.247 D/G520Eeg ( 6767): [result] #370 seq=5528 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=155
+12-04 18:32:51.247 D/G520Eeg ( 6767): [stats] raw=741 result=370 valid=215 samples=189696 bad=0 lost=1 rate=512Hz
+12-04 18:32:52.273 D/G520Eeg ( 6767): [result] #371 seq=5529 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=156
+12-04 18:32:52.989 D/G520Eeg ( 6767): [raw] #745 seq=11108 rate=512Hz samples=256 last=179.0 total=190720 lost=1
+12-04 18:32:53.295 D/G520Eeg ( 6767): [result] #372 seq=5530 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=157
+12-04 18:32:54.196 D/G520Eeg ( 6767): [result] #373 seq=5531 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=158
+12-04 18:32:55.346 D/G520Eeg ( 6767): [result] #374 seq=5532 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=159
+12-04 18:32:55.394 D/G520Eeg ( 6767): [raw] #750 seq=11113 rate=512Hz samples=256 last=-22.0 total=192000 lost=1
+12-04 18:32:56.265 D/G520Eeg ( 6767): [result] #375 seq=5533 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=160
+12-04 18:32:57.289 D/G520Eeg ( 6767): [result] #376 seq=5534 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=161
+12-04 18:32:57.909 D/G520Eeg ( 6767): [raw] #755 seq=11118 rate=512Hz samples=256 last=-233.0 total=193280 lost=1
+12-04 18:32:58.313 D/G520Eeg ( 6767): [result] #377 seq=5535 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=162
+12-04 18:32:59.237 D/G520Eeg ( 6767): [result] #378 seq=5536 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=163
+12-04 18:33:00.258 D/G520Eeg ( 6767): [result] #379 seq=5537 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=164
+12-04 18:33:00.380 D/G520Eeg ( 6767): [raw] #760 seq=11123 rate=512Hz samples=256 last=-222.0 total=194560 lost=1
+12-04 18:33:01.282 D/G520Eeg ( 6767): [result] #380 seq=5538 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=165
+12-04 18:33:01.282 D/G520Eeg ( 6767): [stats] raw=761 result=380 valid=215 samples=194816 bad=0 lost=1 rate=512Hz
+12-04 18:33:02.198 D/G520Eeg ( 6767): [result] #381 seq=5539 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=166
+12-04 18:33:02.921 D/G520Eeg ( 6767): [raw] #765 seq=11128 rate=512Hz samples=256 last=313.0 total=195840 lost=1
+12-04 18:33:03.228 D/G520Eeg ( 6767): [result] #382 seq=5540 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=167
+12-04 18:33:04.253 D/G520Eeg ( 6767): [result] #383 seq=5541 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=168
+12-04 18:33:05.276 D/G520Eeg ( 6767): [result] #384 seq=5542 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=169
+12-04 18:33:05.358 D/G520Eeg ( 6767): [raw] #770 seq=11133 rate=512Hz samples=256 last=-285.0 total=197120 lost=1
+12-04 18:33:06.227 D/G520Eeg ( 6767): [result] #385 seq=5543 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=170
+12-04 18:33:07.220 D/G520Eeg ( 6767): [result] #386 seq=5544 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=171
+12-04 18:33:07.938 D/G520Eeg ( 6767): [raw] #775 seq=11138 rate=512Hz samples=256 last=171.0 total=198400 lost=1
+12-04 18:33:08.247 D/G520Eeg ( 6767): [result] #387 seq=5545 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=172
+12-04 18:33:09.269 D/G520Eeg ( 6767): [result] #388 seq=5546 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=173
+12-04 18:33:10.294 D/G520Eeg ( 6767): [result] #389 seq=5547 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=174
+12-04 18:33:10.354 D/G520Eeg ( 6767): [raw] #780 seq=11143 rate=512Hz samples=256 last=-19.0 total=199680 lost=1
+12-04 18:33:11.318 D/G520Eeg ( 6767): [result] #390 seq=5548 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=175
+12-04 18:33:11.319 D/G520Eeg ( 6767): [stats] raw=781 result=390 valid=215 samples=199936 bad=0 lost=1 rate=512Hz
+12-04 18:33:12.239 D/G520Eeg ( 6767): [result] #391 seq=5549 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=176
+12-04 18:33:12.853 D/G520Eeg ( 6767): [raw] #785 seq=11148 rate=512Hz samples=256 last=133.0 total=200960 lost=1
+12-04 18:33:13.263 D/G520Eeg ( 6767): [result] #392 seq=5550 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=177
+12-04 18:33:14.293 D/G520Eeg ( 6767): [result] #393 seq=5551 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=178
+12-04 18:33:15.209 D/G520Eeg ( 6767): [result] #394 seq=5552 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=179
+12-04 18:33:15.320 D/G520Eeg ( 6767): [raw] #790 seq=11153 rate=512Hz samples=256 last=-90.0 total=202240 lost=1
+12-04 18:33:16.235 D/G520Eeg ( 6767): [result] #395 seq=5553 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=180
+12-04 18:33:17.261 D/G520Eeg ( 6767): [result] #396 seq=5554 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=181
+12-04 18:33:17.821 D/G520Eeg ( 6767): [raw] #795 seq=11158 rate=512Hz samples=256 last=-232.0 total=203520 lost=1
+12-04 18:33:18.281 D/G520Eeg ( 6767): [result] #397 seq=5555 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=182
+12-04 18:33:19.317 D/G520Eeg ( 6767): [result] #398 seq=5556 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=183
+12-04 18:33:20.229 D/G520Eeg ( 6767): [result] #399 seq=5557 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=184
+12-04 18:33:20.301 D/G520Eeg ( 6767): [raw] #800 seq=11163 rate=512Hz samples=256 last=97.0 total=204800 lost=1
+12-04 18:33:21.251 D/G520Eeg ( 6767): [result] #400 seq=5558 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=185
+12-04 18:33:21.252 D/G520Eeg ( 6767): [stats] raw=801 result=400 valid=215 samples=205056 bad=0 lost=1 rate=512Hz
+12-04 18:33:22.275 D/G520Eeg ( 6767): [result] #401 seq=5559 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=186
+12-04 18:33:22.890 D/G520Eeg ( 6767): [raw] #805 seq=11168 rate=512Hz samples=256 last=865.0 total=206080 lost=1
+12-04 18:33:23.298 D/G520Eeg ( 6767): [result] #402 seq=5560 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=187
+12-04 18:33:24.195 D/G520Eeg ( 6767): [result] #403 seq=5561 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=188
+12-04 18:33:25.195 D/G520Eeg ( 6767): [result] #404 seq=5562 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=189
+12-04 18:33:25.283 D/G520Eeg ( 6767): [raw] #810 seq=11173 rate=512Hz samples=256 last=-193.0 total=207360 lost=1
+12-04 18:33:26.195 D/G520Eeg ( 6767): [result] #405 seq=5563 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=190
+12-04 18:33:27.292 D/G520Eeg ( 6767): [result] #406 seq=5564 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=191
+12-04 18:33:27.805 D/G520Eeg ( 6767): [raw] #815 seq=11178 rate=512Hz samples=256 last=-249.0 total=208640 lost=1
+12-04 18:33:28.317 D/G520Eeg ( 6767): [result] #407 seq=5565 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=192
+12-04 18:33:29.237 D/G520Eeg ( 6767): [result] #408 seq=5566 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=193
+12-04 18:33:30.262 D/G520Eeg ( 6767): [result] #409 seq=5567 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=194
+12-04 18:33:30.263 D/G520Eeg ( 6767): [raw] #820 seq=11183 rate=512Hz samples=256 last=601.0 total=209920 lost=1
+12-04 18:33:31.288 D/G520Eeg ( 6767): [result] #410 seq=5568 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=195
+12-04 18:33:31.288 D/G520Eeg ( 6767): [stats] raw=821 result=410 valid=215 samples=210176 bad=0 lost=1 rate=512Hz
+12-04 18:33:32.197 D/G520Eeg ( 6767): [result] #411 seq=5569 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=196
+12-04 18:33:32.825 D/G520Eeg ( 6767): [raw] #825 seq=11188 rate=512Hz samples=256 last=235.0 total=211200 lost=1
+12-04 18:33:33.337 D/G520Eeg ( 6767): [result] #412 seq=5570 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=197
+12-04 18:33:34.257 D/G520Eeg ( 6767): [result] #413 seq=5571 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=198
+12-04 18:33:35.278 D/G520Eeg ( 6767): [result] #414 seq=5572 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=199
+12-04 18:33:35.279 D/G520Eeg ( 6767): [raw] #830 seq=11193 rate=512Hz samples=256 last=-152.0 total=212480 lost=1
+12-04 18:33:36.304 D/G520Eeg ( 6767): [result] #415 seq=5573 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=200
+12-04 18:33:37.249 D/G520Eeg ( 6767): [result] #416 seq=5574 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=201
+12-04 18:33:37.737 D/G520Eeg ( 6767): [raw] #835 seq=11198 rate=512Hz samples=256 last=49.0 total=213760 lost=1
+12-04 18:33:38.246 D/G520Eeg ( 6767): [result] #417 seq=5575 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=202
+12-04 18:33:39.249 D/G520Eeg ( 6767): [result] #418 seq=5576 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=203
+12-04 18:33:40.224 D/G520Eeg ( 6767): [raw] #840 seq=11203 rate=512Hz samples=256 last=-197.0 total=215040 lost=1
+12-04 18:33:40.249 D/G520Eeg ( 6767): [result] #419 seq=5577 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=204
+12-04 18:33:41.246 D/G520Eeg ( 6767): [result] #420 seq=5578 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=205
+12-04 18:33:41.246 D/G520Eeg ( 6767): [stats] raw=842 result=420 valid=215 samples=215552 bad=0 lost=1 rate=512Hz
+12-04 18:33:42.247 D/G520Eeg ( 6767): [result] #421 seq=5579 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=206
+12-04 18:33:42.756 D/G520Eeg ( 6767): [raw] #845 seq=11208 rate=512Hz samples=256 last=276.0 total=216320 lost=1
+12-04 18:33:43.369 D/G520Eeg ( 6767): [result] #422 seq=5580 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=207
+12-04 18:33:44.301 D/G520Eeg ( 6767): [result] #423 seq=5581 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=208
+12-04 18:33:45.317 D/G520Eeg ( 6767): [raw] #850 seq=11213 rate=512Hz samples=256 last=-98.0 total=217600 lost=1
+12-04 18:33:45.318 D/G520Eeg ( 6767): [result] #424 seq=5582 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=209
+12-04 18:33:46.249 D/G520Eeg ( 6767): [result] #425 seq=5583 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=210
+12-04 18:33:47.266 D/G520Eeg ( 6767): [result] #426 seq=5584 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=211
+12-04 18:33:47.772 D/G520Eeg ( 6767): [raw] #855 seq=11218 rate=512Hz samples=256 last=-43.0 total=218880 lost=1
+12-04 18:33:48.285 D/G520Eeg ( 6767): [result] #427 seq=5585 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=212
+12-04 18:33:49.253 D/G520Eeg ( 6767): [result] #428 seq=5586 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=213
+12-04 18:33:50.231 D/G520Eeg ( 6767): [raw] #860 seq=11223 rate=512Hz samples=256 last=185.0 total=220160 lost=1
+12-04 18:33:50.245 D/G520Eeg ( 6767): [result] #429 seq=5587 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=214
+12-04 18:33:51.255 D/G520Eeg ( 6767): [result] #430 seq=5588 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=215
+12-04 18:33:51.255 D/G520Eeg ( 6767): [stats] raw=862 result=430 valid=215 samples=220672 bad=0 lost=1 rate=512Hz
+12-04 18:33:52.278 D/G520Eeg ( 6767): [result] #431 seq=5589 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=216
+12-04 18:33:52.790 D/G520Eeg ( 6767): [raw] #865 seq=11228 rate=512Hz samples=256 last=-53.0 total=221440 lost=1
+12-04 18:33:53.247 D/G520Eeg ( 6767): [result] #432 seq=5590 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=217
+12-04 18:33:54.244 D/G520Eeg ( 6767): [result] #433 seq=5591 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=218
+12-04 18:33:55.253 D/G520Eeg ( 6767): [raw] #870 seq=11233 rate=512Hz samples=256 last=-534.0 total=222720 lost=1
+12-04 18:33:55.254 D/G520Eeg ( 6767): [result] #434 seq=5592 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=219
+12-04 18:33:56.277 D/G520Eeg ( 6767): [result] #435 seq=5593 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=220
+12-04 18:33:57.245 D/G520Eeg ( 6767): [result] #436 seq=5594 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=221
+12-04 18:33:57.705 D/G520Eeg ( 6767): [raw] #875 seq=11238 rate=512Hz samples=256 last=-292.0 total=224000 lost=1
+12-04 18:33:58.244 D/G520Eeg ( 6767): [result] #437 seq=5595 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=222
+12-04 18:33:59.242 D/G520Eeg ( 6767): [result] #438 seq=5596 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=223
+12-04 18:34:00.164 D/G520Eeg ( 6767): [raw] #880 seq=11243 rate=512Hz samples=256 last=-186.0 total=225280 lost=1
+12-04 18:34:00.243 D/G520Eeg ( 6767): [result] #439 seq=5597 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=224
+12-04 18:34:01.249 D/G520Eeg ( 6767): [result] #440 seq=5598 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=225
+12-04 18:34:01.249 D/G520Eeg ( 6767): [stats] raw=882 result=440 valid=215 samples=225792 bad=0 lost=1 rate=512Hz
+12-04 18:34:02.241 D/G520Eeg ( 6767): [result] #441 seq=5599 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=226
+12-04 18:34:02.724 D/G520Eeg ( 6767): [raw] #885 seq=11248 rate=512Hz samples=256 last=333.0 total=226560 lost=1
+12-04 18:34:03.244 D/G520Eeg ( 6767): [result] #442 seq=5600 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=227
+12-04 18:34:04.252 D/G520Eeg ( 6767): [result] #443 seq=5601 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=228
+12-04 18:34:05.186 D/G520Eeg ( 6767): [raw] #890 seq=11253 rate=512Hz samples=256 last=-56.0 total=227840 lost=1
+12-04 18:34:05.242 D/G520Eeg ( 6767): [result] #444 seq=5602 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=229
+12-04 18:34:06.245 D/G520Eeg ( 6767): [result] #445 seq=5603 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=230
+12-04 18:34:07.244 D/G520Eeg ( 6767): [result] #446 seq=5604 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=231
+12-04 18:34:07.746 D/G520Eeg ( 6767): [raw] #895 seq=11258 rate=512Hz samples=256 last=-103.0 total=229120 lost=1
+12-04 18:34:08.253 D/G520Eeg ( 6767): [result] #447 seq=5605 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=232
+12-04 18:34:09.244 D/G520Eeg ( 6767): [result] #448 seq=5606 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=233
+12-04 18:34:10.201 D/G520Eeg ( 6767): [raw] #900 seq=11263 rate=512Hz samples=256 last=3.0 total=230400 lost=1
+12-04 18:34:10.241 D/G520Eeg ( 6767): [result] #449 seq=5607 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=234
+12-04 18:34:11.240 D/G520Eeg ( 6767): [result] #450 seq=5608 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=235
+12-04 18:34:11.240 D/G520Eeg ( 6767): [stats] raw=902 result=450 valid=215 samples=230912 bad=0 lost=1 rate=512Hz
+12-04 18:34:12.241 D/G520Eeg ( 6767): [result] #451 seq=5609 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=236
+12-04 18:34:12.659 D/G520Eeg ( 6767): [raw] #905 seq=11268 rate=512Hz samples=256 last=20.0 total=231680 lost=1
+12-04 18:34:13.241 D/G520Eeg ( 6767): [result] #452 seq=5610 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=237
+12-04 18:34:14.239 D/G520Eeg ( 6767): [result] #453 seq=5611 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=238
+12-04 18:34:15.115 D/G520Eeg ( 6767): [raw] #910 seq=11273 rate=512Hz samples=256 last=20.0 total=232960 lost=1
+12-04 18:34:15.239 D/G520Eeg ( 6767): [result] #454 seq=5612 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=239
+12-04 18:34:16.239 D/G520Eeg ( 6767): [result] #455 seq=5613 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=240
+12-04 18:34:17.242 D/G520Eeg ( 6767): [result] #456 seq=5614 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=241
+12-04 18:34:17.677 D/G520Eeg ( 6767): [raw] #915 seq=11278 rate=512Hz samples=256 last=88.0 total=234240 lost=1
+12-04 18:34:18.240 D/G520Eeg ( 6767): [result] #457 seq=5615 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=242
+12-04 18:34:19.239 D/G520Eeg ( 6767): [result] #458 seq=5616 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=243
+12-04 18:34:20.130 D/G520Eeg ( 6767): [raw] #920 seq=11283 rate=512Hz samples=256 last=73.0 total=235520 lost=1
+12-04 18:34:20.241 D/G520Eeg ( 6767): [result] #459 seq=5617 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=244
+12-04 18:34:21.240 D/G520Eeg ( 6767): [result] #460 seq=5618 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=245
+12-04 18:34:21.240 D/G520Eeg ( 6767): [stats] raw=922 result=460 valid=215 samples=236032 bad=0 lost=1 rate=512Hz
+12-04 18:34:22.241 D/G520Eeg ( 6767): [result] #461 seq=5619 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=246
+12-04 18:34:22.589 D/G520Eeg ( 6767): [raw] #925 seq=11288 rate=512Hz samples=256 last=-33.0 total=236800 lost=1
+12-04 18:34:23.241 D/G520Eeg ( 6767): [result] #462 seq=5620 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=247
+12-04 18:34:24.238 D/G520Eeg ( 6767): [result] #463 seq=5621 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=248
+12-04 18:34:25.155 D/G520Eeg ( 6767): [raw] #930 seq=11293 rate=512Hz samples=256 last=90.0 total=238080 lost=1
+12-04 18:34:25.241 D/G520Eeg ( 6767): [result] #464 seq=5622 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=249
+12-04 18:34:26.237 D/G520Eeg ( 6767): [result] #465 seq=5623 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=250
+12-04 18:34:27.240 D/G520Eeg ( 6767): [result] #466 seq=5624 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=251
+12-04 18:34:27.607 D/G520Eeg ( 6767): [raw] #935 seq=11298 rate=512Hz samples=256 last=19.0 total=239360 lost=1
+12-04 18:34:28.238 D/G520Eeg ( 6767): [result] #467 seq=5625 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=252
+12-04 18:34:29.240 D/G520Eeg ( 6767): [result] #468 seq=5626 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=253
+12-04 18:34:30.065 D/G520Eeg ( 6767): [raw] #940 seq=11303 rate=512Hz samples=256 last=114.0 total=240640 lost=1
+12-04 18:34:30.237 D/G520Eeg ( 6767): [result] #469 seq=5627 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=254
+12-04 18:34:31.238 D/G520Eeg ( 6767): [result] #470 seq=5628 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=255
+12-04 18:34:31.238 D/G520Eeg ( 6767): [stats] raw=942 result=470 valid=215 samples=241152 bad=0 lost=1 rate=512Hz
+12-04 18:34:32.237 D/G520Eeg ( 6767): [result] #471 seq=5629 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=256
+12-04 18:34:32.523 D/G520Eeg ( 6767): [raw] #945 seq=11308 rate=512Hz samples=256 last=-87.0 total=241920 lost=1
+12-04 18:34:33.238 D/G520Eeg ( 6767): [result] #472 seq=5630 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=257
+12-04 18:34:34.239 D/G520Eeg ( 6767): [result] #473 seq=5631 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=258
+12-04 18:34:35.082 D/G520Eeg ( 6767): [raw] #950 seq=11313 rate=512Hz samples=256 last=-114.0 total=243200 lost=1
+12-04 18:34:35.238 D/G520Eeg ( 6767): [result] #474 seq=5632 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=259
+12-04 18:34:36.240 D/G520Eeg ( 6767): [result] #475 seq=5633 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=260
+12-04 18:34:37.337 D/G520Eeg ( 6767): [result] #476 seq=5634 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=261
+12-04 18:34:37.505 D/G520Eeg ( 6767): [raw] #955 seq=11318 rate=512Hz samples=256 last=-170.0 total=244480 lost=1
+12-04 18:34:38.241 D/G520Eeg ( 6767): [result] #477 seq=5635 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=262
+12-04 18:34:39.237 D/G520Eeg ( 6767): [result] #478 seq=5636 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=263
+12-04 18:34:40.101 D/G520Eeg ( 6767): [raw] #960 seq=11323 rate=512Hz samples=256 last=-41.0 total=245760 lost=1
+12-04 18:34:40.238 D/G520Eeg ( 6767): [result] #479 seq=5637 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=264
+12-04 18:34:41.237 D/G520Eeg ( 6767): [result] #480 seq=5638 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=265
+12-04 18:34:41.237 D/G520Eeg ( 6767): [stats] raw=962 result=480 valid=215 samples=246272 bad=0 lost=1 rate=512Hz
+12-04 18:34:42.236 D/G520Eeg ( 6767): [result] #481 seq=5639 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=266
+12-04 18:34:42.580 D/G520Eeg ( 6767): [raw] #965 seq=11328 rate=512Hz samples=256 last=299.0 total=247040 lost=1
+12-04 18:34:43.275 D/G520Eeg ( 6767): [result] #482 seq=5640 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=267
+12-04 18:34:44.241 D/G520Eeg ( 6767): [result] #483 seq=5641 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=268
+12-04 18:34:45.016 D/G520Eeg ( 6767): [raw] #970 seq=11333 rate=512Hz samples=256 last=349.0 total=248320 lost=1
+12-04 18:34:45.322 D/G520Eeg ( 6767): [result] #484 seq=5642 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=269
+12-04 18:34:46.236 D/G520Eeg ( 6767): [result] #485 seq=5643 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=270
+12-04 18:34:47.241 D/G520Eeg ( 6767): [result] #486 seq=5644 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=271
+12-04 18:34:47.469 D/G520Eeg ( 6767): [raw] #975 seq=11338 rate=512Hz samples=256 last=-186.0 total=249600 lost=1
+12-04 18:34:48.293 D/G520Eeg ( 6767): [result] #487 seq=5645 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=272
+12-04 18:34:49.319 D/G520Eeg ( 6767): [result] #488 seq=5646 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=273
+12-04 18:34:50.037 D/G520Eeg ( 6767): [raw] #980 seq=11343 rate=512Hz samples=256 last=283.0 total=250880 lost=1
+12-04 18:34:50.236 D/G520Eeg ( 6767): [result] #489 seq=5647 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=274
+12-04 18:34:51.013 I/G520EegUdp( 6767): [udp] 接收停止，本轮共 1470 个包
+12-04 18:34:51.014 I/G520Eeg ( 6767): [ble] 发送 eeg_stop → {"cmd":"eeg_stop","request_id":"5816658a-d7e9-4918-b11d-ce2cf6de56e7","session_id":"bc4c6314-a69e-47a1-9862-b2171fa2f459"}
+12-04 18:34:51.015 I/BleManager( 6767): 发送数据：{"action":"app_data","cmd":"ack","data":{"data":"{\"cmd\":\"eeg_stop\",\"request_id\":\"5816658a-d7e9-4918-b11d-ce2cf6de56e7\",\"session_id\":\"bc4c6314-a69e-47a1-9862-b2171fa2f459\"}"},"pkg":"com.goolton.eegservice"}
+12-04 18:34:51.019 I/G520Eeg ( 6767): [session] 已停止 raw=981 result=489 valid=215
+12-04 18:34:51.155 I/BleManager( 6767): 收到服务器消息：{"action":"app_data","cmd":"ack","data":{"data":"{\"code\":\"BCI_4001\",\"event\":\"error\",\"message\":\"Unsupported BCI command\"}"},"pkg":"com.goolton.eegservice"}
+12-04 18:34:51.158 D/G520Link( 6767): raw={"action":"app_data","cmd":"ack","data":{"data":"{\"code\":\"BCI_4001\",\"event\":\"error\",\"message\":\"Unsupported BCI command\"}"},"pkg":"com.goolton.eegservice"}
+12-04 18:34:51.158 I/G520Link( 6767): [ble] ← action=APP_DATA cmd=ACK data={"code":"BCI_4001","event":"error","message":"Unsupported BCI command"}
+12-04 18:34:51.159 I/G520Eeg ( 6767): [event] error ← {"code":"BCI_4001","event":"error","message":"Unsupported BCI command"}
+12-04 18:34:51.205 I/BleManager( 6767): 收到服务器消息：{"action":"app_data","cmd":"ack"}
+12-04 18:34:51.206 D/G520Link( 6767): raw={"action":"app_data","cmd":"ack"}
+12-04 18:34:51.206 I/G520Link( 6767): [ble] ← action=APP_DATA cmd=ACK
+12-04 18:34:51.299 I/BleManager( 6767): 收到服务器消息：{"action":"app_data","cmd":"ack","data":{"data":"{\"event\":\"eeg_status\",\"request_id\":\"5816658a-d7e9-4918-b11d-ce2cf6de56e7\",\"session_id\":\"bc4c6314-a69e-47a1-9862-b2171fa2f459\",\"state\":\"IDLE\"}"},"pkg":"com.goolton.eegservice"}
+12-04 18:34:51.300 D/G520Link( 6767): raw={"action":"app_data","cmd":"ack","data":{"data":"{\"event\":\"eeg_status\",\"request_id\":\"5816658a-d7e9-4918-b11d-ce2cf6de56e7\",\"session_id\":\"bc4c6314-a69e-47a1-9862-b2171fa2f459\",\"state\":\"IDLE\"}"},"pkg":"com.goolton.eegservice"}
+12-04 18:34:51.301 I/G520Link( 6767): [ble] ← action=APP_DATA cmd=ACK data={"event":"eeg_status","request_id":"5816658a-d7e9-4918-b11d-ce2cf6de56e7","session_id":"bc4c6314-a69e-47a1-9862-b2171fa2f459","state":"IDLE"}
+12-04 18:34:51.302 I/G520Eeg ( 6767): [event] eeg_status ← {"event":"eeg_status","request_id":"5816658a-d7e9-4918-b11d-ce2cf6de56e7","session_id":"bc4c6314-a69e-47a1-9862-b2171fa2f459","state":"IDLE"}
+12-04 18:56:10.320 I/G520Eeg ( 6767): [session] 已停止 raw=981 result=489 valid=215
+12-04 18:59:00.607 I/BleManager(10212): 蓝牙服务初始化
+12-04 18:59:00.609 D/BleManager(10212): A2DP playback receiver registered.
+12-04 18:59:00.793 D/G520Photos(10212): 本地照片 15 张
+12-04 18:59:01.375 D/G520Photos(10212): 本地照片 15 张
+12-04 18:59:23.651 D/G520Photos(10212): 本地照片 15 张
+12-04 18:59:25.018 W/BleManager(10212): stop Scan
+12-04 18:59:25.031 D/BleManager(10212): Start scan …
+12-04 18:59:25.042 D/G520Link(10212): scan=true
+12-04 18:59:28.094 D/BleManager(10212): Found 5A:C6:8D:00:21:15 ARGlasses-4481
+12-04 18:59:28.098 D/G520Link(10212): 扫描到设备 ARGlasses-4481 5A:C6:8D:00:21:15 rssi=-70
+12-04 18:59:28.703 D/BleManager(10212): Found 5A:C6:8D:00:21:15 ARGlasses-4481
+12-04 18:59:28.705 D/G520Link(10212): 扫描到设备 ARGlasses-4481 5A:C6:8D:00:21:15 rssi=-61
+12-04 18:59:30.105 D/BleManager(10212): Stop scan …
+12-04 18:59:30.105 D/G520Link(10212): scan=false
+12-04 18:59:30.119 I/G520Link(10212): 连接选定设备 ARGlasses-4481 5A:C6:8D:00:21:15
+12-04 18:59:30.120 D/BleManager(10212): Connecting …
+12-04 18:59:31.278 D/BleManager(10212): 连接状态：2
+12-04 18:59:31.278 D/BleManager(10212): Connected, discovering …
+12-04 18:59:32.200 I/BleManager(10212): enableNotify: wrote CCCD(0x2902)
+12-04 18:59:32.200 D/BleManager(10212): Service discovered, awaiting version probe… ready=true
+12-04 18:59:32.201 I/BleManager(10212): kickstart: readCharacteristic -> false
+12-04 18:59:32.270 I/BleManager(10212): 协议版本:GBL2 (v2), probe='GBL2'
+12-04 18:59:32.273 D/BleManager(10212): Link READY (versionProbed), flushing pending ctrl queue…
+12-04 18:59:32.274 I/G520Link(10212): [link] GATT 已连接 device=ARGlasses-4481，请求媒体服务
+12-04 18:59:32.327 I/G520Link(10212): [media] 发送 wifi_service_start，等待 NetConfig…
+12-04 18:59:32.341 I/BleManager(10212): 发送数据：{"action":"key_event","cmd":"ack","data":{"key_code":135}}
+12-04 18:59:32.341 I/BleManager(10212): 发送数据：{"action":"wifi_service_start","cmd":"ack"}
+12-04 18:59:32.343 D/BleManager(10212): Sent KEY_EVENT_REFRESH to update active device binding.
+12-04 18:59:33.016 D/BleManager(10212): MTU Negotiated = 517
+12-04 18:59:33.259 I/BleManager(10212): 协议版本:GBL2 (v2), probe='GBL2'
+12-04 18:59:35.046 W/BleManager(10212): stop Scan
+12-04 18:59:35.658 I/G520Eeg (10212): [session] 已停止 raw=0 result=0 valid=0
+12-04 18:59:35.686 I/G520Eeg (10212): [session] 开始会话 session=a92c2bff-aa00-465f-8c3b-a0c6663f25d5 本机Wi-Fi=192.168.14.186
+12-04 18:59:35.691 I/G520Eeg (10212): [udp] 已绑定 192.168.14.186:37125，准备下发 eeg_start
+12-04 18:59:35.695 I/G520Eeg (10212): [ble] 发送 eeg_start → {"cmd":"eeg_start","request_id":"1c7c6578-a4b6-4cf9-8d3f-205d0c28d3bb","session_id":"a92c2bff-aa00-465f-8c3b-a0c6663f25d5","ip":"192.168.14.186","port":37125,"protocol_version":1}
+12-04 18:59:35.696 I/BleManager(10212): 发送数据：{"action":"app_data","cmd":"ack","data":{"data":"{\"cmd\":\"eeg_start\",\"request_id\":\"1c7c6578-a4b6-4cf9-8d3f-205d0c28d3bb\",\"session_id\":\"a92c2bff-aa00-465f-8c3b-a0c6663f25d5\",\"ip\":\"192.168.14.186\",\"port\":37125,\"protocol_version\":1}"},"pkg":"com.goolton.eegservice"}
+12-04 18:59:36.313 D/G520EegUdp(10212): [udp] #1 1100B ← {"rate":512,"samples":[164,245,468,776,612,17,-120,-102,-229,-252,-30,0,16,189,283,28,-130,-34,-45,-172,-20,117,185,272,405,363,-24,-293,-328,-285,-87,156,165,242,452,492,60,-56,-5,-99,-179,-3,50,37,122,209,42,-94,-195,-178,-121,107,234,177,234,405,291,109,32,-124,-297,-150,56,37,101,203,157,28,68,10,-204,-259,-28,-46,122,359,327,-67,-126,-134,-369,-538,17,346,357,440,371,26,-69,-91,-150,-342,-326,-125,-291,-376,-187,75,193,285,51,-197,178,650,476,425,621,645,59,-307,-348,-347,-315,-7,33,84,284,434,163,113,81,-149,-262,55,155,117,178,289,514,652,629,308,-109,-92,151,53,-165,-72,147,74,-154,-486,-664,-389,48,134,165,264,209,-122,-11,90,24,-98,114,313,297,341,338,194,135,36,-254,-375,-108,75,38,105,276,181,-77,-195,-299,-420,-298,67,-14,11,284,359,99,82,-18,-266,-346,-71,-29,-24,210,354,108,9,12,-209,-492,-230,-74,-193,49,435,407,296,213,-72,-253,-6,233,100,-50,105,210,50,90,9,-229,-273,11,-23,-69,144,266,10,-73,-100,-58,-154,1,87,104,229,336,215,201,182,-83,-333,-209,-82,-115,28,203,169,134,267,113,-327,-460,-193,-136,1,188,226,179,407,341,-49],"seq":14327,"tick":6528688,"type":"raw"}
+12-04 18:59:36.314 D/G520Eeg (10212): [raw] #1 seq=14327 rate=512Hz samples=256 last=-49.0 total=256 lost=0
+12-04 18:59:36.435 D/G520EegUdp(10212): [udp] #2 120B ← {"artifact":null,"confidence":null,"emotion":null,"quality":200,"seq":7133,"tick":6529186,"type":"result","valid":false}
+12-04 18:59:36.436 D/G520Eeg (10212): [result] #1 seq=7133 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=1
+12-04 18:59:36.436 D/G520Eeg (10212): [stats] raw=1 result=1 valid=0 samples=256 bad=0 lost=0 rate=512Hz
+12-04 18:59:36.811 D/G520EegUdp(10212): [udp] #3 1147B ← {"rate":512,"samples":[-293,-37,38,29,182,269,117,184,229,-11,-291,-168,-17,-41,105,272,41,-57,146,50,-233,-248,-27,-11,165,265,-19,-222,-2,-97,-334,-392,-180,-89,17,306,471,267,294,263,-13,-366,-218,-52,-121,-157,-168,-189,73,166,-41,-291,-92,105,89,150,364,364,248,363,369,20,-245,-214,-298,-294,-36,311,475,548,295,-161,-402,-162,-218,-162,155,331,69,85,146,-58,-215,-58,-39,-147,-40,200,209,194,249,-7,-454,-430,36,19,-34,58,224,307,560,416,-87,-350,-129,-174,-139,99,274,107,177,211,-120,-455,-300,-299,-228,168,244,-146,-181,241,330,16,-139,-171,-199,-39,203,290,244,371,375,-11,-295,-181,-174,-36,194,259,-18,105,153,-44,-217,-328,-349,-121,229,338,51,203,435,170,-290,-170,12,-55,40,275,220,168,213,-25,-173,-86,-74,-216,-135,176,322,186,295,189,-183,-423,-344,-441,-179,218,299,39,197,328,64,-202,-86,-110,-187,-55,229,145,85,216,155,-101,-77,-39,-119,51,324,299,192,294,138,-258,-385,-149,-226,-286,-8,325,298,346,250,-41,-330,-260,-213,-56,147,232,22,104,293,144,-140,-97,-76,-134,-22,232,240,204,299,121,-278,-294,-77,-155,-139,-102,-90,168,610,435,-106,-381,-252,-344,-138,266,440,241,280,292],"seq":14328,"tick":6529186,"type":"raw"}
+12-04 18:59:36.811 D/G520Eeg (10212): [raw] #2 seq=14328 rate=512Hz samples=256 last=292.0 total=512 lost=0
+12-04 18:59:37.063 I/BleManager(10212): 收到服务器消息：{"action":"app_data","cmd":"ack","data":{"data":"{\"code\":\"BCI_4001\",\"event\":\"error\",\"message\":\"Unsupported BCI command\"}"},"pkg":"com.goolton.eegservice"}
+12-04 18:59:37.071 D/G520Link(10212): raw={"action":"app_data","cmd":"ack","data":{"data":"{\"code\":\"BCI_4001\",\"event\":\"error\",\"message\":\"Unsupported BCI command\"}"},"pkg":"com.goolton.eegservice"}
+12-04 18:59:37.072 I/G520Link(10212): [ble] ← action=APP_DATA cmd=ACK data={"code":"BCI_4001","event":"error","message":"Unsupported BCI command"}
+12-04 18:59:37.076 I/G520Eeg (10212): [event] error ← {"code":"BCI_4001","event":"error","message":"Unsupported BCI command"}
+12-04 18:59:37.112 I/BleManager(10212): 收到服务器消息：{"action":"app_data","cmd":"ack"}
+12-04 18:59:37.114 D/G520Link(10212): raw={"action":"app_data","cmd":"ack"}
+12-04 18:59:37.115 I/G520Link(10212): [ble] ← action=APP_DATA cmd=ACK
+12-04 18:59:37.163 I/BleManager(10212): 收到服务器消息：{"action":"device_info","cmd":"ack","data":{"data":"{\"apps\":[\"throttling\"],\"battery\":100,\"isCharging\":false,\"netWorkConnected\":true,\"serial\":\"17772026044481\"}"}}
+12-04 18:59:37.164 D/G520Link(10212): raw={"action":"device_info","cmd":"ack","data":{"data":"{\"apps\":[\"throttling\"],\"battery\":100,\"isCharging\":false,\"netWorkConnected\":true,\"serial\":\"17772026044481\"}"}}
+12-04 18:59:37.164 I/G520Link(10212): [ble] ← action=DEVICE_INFO cmd=ACK data={"apps":["throttling"],"battery":100,"isCharging":false,"netWorkConnected":true,"serial":"17772026044481"}
+12-04 18:59:37.307 I/BleManager(10212): 收到服务器消息：{"action":"app_data","cmd":"ack","data":{"data":"{\"event\":\"eeg_status\",\"request_id\":\"1c7c6578-a4b6-4cf9-8d3f-205d0c28d3bb\",\"session_id\":\"a92c2bff-aa00-465f-8c3b-a0c6663f25d5\",\"state\":\"STREAMING\"}"},"pkg":"com.goolton.eegservice"}
+12-04 18:59:37.309 D/G520Link(10212): raw={"action":"app_data","cmd":"ack","data":{"data":"{\"event\":\"eeg_status\",\"request_id\":\"1c7c6578-a4b6-4cf9-8d3f-205d0c28d3bb\",\"session_id\":\"a92c2bff-aa00-465f-8c3b-a0c6663f25d5\",\"state\":\"STREAMING\"}"},"pkg":"com.goolton.eegservice"}
+12-04 18:59:37.309 I/G520Link(10212): [ble] ← action=APP_DATA cmd=ACK data={"event":"eeg_status","request_id":"1c7c6578-a4b6-4cf9-8d3f-205d0c28d3bb","session_id":"a92c2bff-aa00-465f-8c3b-a0c6663f25d5","state":"STREAMING"}
+12-04 18:59:37.311 I/G520Eeg (10212): [event] eeg_status ← {"event":"eeg_status","request_id":"1c7c6578-a4b6-4cf9-8d3f-205d0c28d3bb","session_id":"a92c2bff-aa00-465f-8c3b-a0c6663f25d5","state":"STREAMING"}
+12-04 18:59:37.321 D/G520EegUdp(10212): [udp] #4 1142B ← {"rate":512,"samples":[20,-306,-189,-56,-74,102,299,203,243,289,-28,-338,-170,-42,-204,-164,69,39,-18,308,372,-21,-262,-132,-238,-156,55,106,76,394,356,-109,-444,-182,-122,-205,87,593,480,365,316,75,-246,-203,-173,-186,-9,202,169,75,148,156,-35,-100,-57,-237,-163,132,268,189,273,180,-8,-161,-65,-188,-157,107,345,329,436,341,-73,-393,-246,-261,-253,-22,245,229,220,182,-92,-267,-84,-13,-166,-88,169,231,122,231,168,-102,-282,-215,-246,-75,188,307,165,411,432,-11,-354,-219,-230,-200,12,237,80,86,282,122,-233,-201,-137,-200,-72,243,274,245,344,153,-184,-205,-52,-148,-71,208,311,154,290,352,43,-293,-285,-261,-74,214,320,82,133,250,133,-129,-190,-277,-305,-70,274,272,257,325,121,-202,-172,-75,-163,-60,101,41,53,308,226,5,-66,-11,-148,-117,90,208,44,186,197,-118,-369,-219,-360,-308,114,439,314,299,274,16,-301,-101,55,-68,-75,161,209,198,313,155,-219,-172,44,-209,-211,169,355,230,296,150,-203,-360,-181,-290,-339,-76,376,395,390,338,74,-188,-33,-7,-83,26,217,137,182,306,140,-215,-251,-105,-58,18,165,129,101,224,-37,-257,-294,-250,-331,-217,39,376,372,416,311,2,-243,-94,-148,-183,70,328,235,279],"seq":14329,"tick":6529685,"type":"raw"}
+12-04 18:59:37.321 D/G520Eeg (10212): [raw] #3 seq=14329 rate=512Hz samples=256 last=279.0 total=768 lost=0
+12-04 18:59:37.358 I/BleManager(10212): 收到服务器消息：{"action":"app_data","cmd":"ack","data":{"data":"{\"code\":\"BCI_4001\",\"event\":\"error\",\"message\":\"Unsupported BCI command\"}"},"pkg":"com.goolton.eegservice"}
+12-04 18:59:37.360 D/G520Link(10212): raw={"action":"app_data","cmd":"ack","data":{"data":"{\"code\":\"BCI_4001\",\"event\":\"error\",\"message\":\"Unsupported BCI command\"}"},"pkg":"com.goolton.eegservice"}
+12-04 18:59:37.375 I/G520Link(10212): [ble] ← action=APP_DATA cmd=ACK data={"code":"BCI_4001","event":"error","message":"Unsupported BCI command"}
+12-04 18:59:37.376 I/G520Eeg (10212): [event] error ← {"code":"BCI_4001","event":"error","message":"Unsupported BCI command"}
+12-04 18:59:37.432 D/G520EegUdp(10212): [udp] #5 120B ← {"artifact":null,"confidence":null,"emotion":null,"quality":200,"seq":7134,"tick":6530184,"type":"result","valid":false}
+12-04 18:59:37.432 D/G520Eeg (10212): [result] #2 seq=7134 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=2
+12-04 18:59:37.432 D/G520Eeg (10212): [stats] raw=3 result=2 valid=0 samples=768 bad=0 lost=0 rate=512Hz
+12-04 18:59:37.455 I/BleManager(10212): 收到服务器消息：{"action":"app_data","cmd":"ack","data":{"data":"{\"event\":\"eeg_first_packet\",\"session_id\":\"a92c2bff-aa00-465f-8c3b-a0c6663f25d5\",\"state\":\"STREAMING\"}"},"pkg":"com.goolton.eegservice"}
+12-04 18:59:37.457 D/G520Link(10212): raw={"action":"app_data","cmd":"ack","data":{"data":"{\"event\":\"eeg_first_packet\",\"session_id\":\"a92c2bff-aa00-465f-8c3b-a0c6663f25d5\",\"state\":\"STREAMING\"}"},"pkg":"com.goolton.eegservice"}
+12-04 18:59:37.457 I/G520Link(10212): [ble] ← action=APP_DATA cmd=ACK data={"event":"eeg_first_packet","session_id":"a92c2bff-aa00-465f-8c3b-a0c6663f25d5","state":"STREAMING"}
+12-04 18:59:37.459 I/G520Eeg (10212): [event] eeg_first_packet ← {"event":"eeg_first_packet","session_id":"a92c2bff-aa00-465f-8c3b-a0c6663f25d5","state":"STREAMING"}
+12-04 18:59:37.834 D/G520EegUdp(10212): [udp] #6 1141B ← {"rate":512,"samples":[308,82,-169,-81,-180,-307,138,562,363,102,178,108,-113,-138,-49,-172,-110,106,72,-53,203,261,-11,-236,-174,-420,-615,-388,40,-70,11,234,-42,-359,-60,107,35,138,449,429,407,377,76,-292,-273,-168,-318,-185,184,259,92,212,224,-62,-248,-180,-212,17,324,412,248,330,178,-268,-426,-170,-185,-11,370,507,308,338,407,194,-87,-57,-131,-292,-194,-84,-113,169,496,199,-183,-165,-17,-197,-123,172,269,136,246,199,-74,-211,-12,-131,-170,66,276,216,445,429,-39,-556,-441,-204,-24,139,266,97,82,217,19,-386,-333,-129,-165,-35,20,-163,-84,358,343,-99,-308,-180,-273,-215,6,200,179,332,360,21,-337,-298,-289,-186,90,290,153,201,250,21,-291,-310,-162,-152,22,380,380,320,400,166,-146,-56,114,-177,-265,144,363,182,213,180,27,-12,85,-51,-87,148,340,201,276,311,67,-209,-200,-346,-358,45,362,184,163,331,216,-113,-137,-27,-106,7,309,293,166,310,201,-197,-209,141,16,-137,64,278,136,199,215,-89,-346,-188,-266,-372,-105,285,242,240,257,42,-196,-145,-140,-170,33,357,325,268,393,173,-212,-286,-68,1,-14,55,149,147,331,288,-59,-278,-98,-155,-164,-19,236,241,269,246,17,-241,-157,-135,-193,-57,147,67],"seq":14330,"tick":6530184,"type":"raw"}
+12-04 18:59:37.835 D/G520Eeg (10212): [raw] #4 seq=14330 rate=512Hz samples=256 last=67.0 total=1024 lost=0
+12-04 18:59:38.340 D/G520Eeg (10212): [raw] #5 seq=14331 rate=512Hz samples=256 last=224.0 total=1280 lost=0
+12-04 18:59:38.435 D/G520Eeg (10212): [result] #3 seq=7135 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=3
+12-04 18:59:38.435 D/G520Eeg (10212): [stats] raw=5 result=3 valid=0 samples=1280 bad=0 lost=0 rate=512Hz
+12-04 18:59:38.777 D/G520Eeg (10212): [raw] #6 seq=14332 rate=512Hz samples=256 last=-12.0 total=1536 lost=0
+12-04 18:59:39.362 D/G520Eeg (10212): [raw] #7 seq=14333 rate=512Hz samples=256 last=-250.0 total=1792 lost=0
+12-04 18:59:39.434 D/G520Eeg (10212): [result] #4 seq=7136 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=4
+12-04 18:59:39.434 D/G520Eeg (10212): [stats] raw=7 result=4 valid=0 samples=1792 bad=0 lost=0 rate=512Hz
+12-04 18:59:39.776 D/G520Eeg (10212): [raw] #8 seq=14334 rate=512Hz samples=256 last=-178.0 total=2048 lost=0
+12-04 18:59:40.283 D/G520Eeg (10212): [raw] #9 seq=14335 rate=512Hz samples=256 last=-227.0 total=2304 lost=0
+12-04 18:59:40.343 W/G520Link(10212): [media] 8000ms 内未收到 NetConfig，照片同步不可用（脑电走 UDP 不受影响）
+12-04 18:59:40.434 D/G520Eeg (10212): [result] #5 seq=7137 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=5
+12-04 18:59:40.435 D/G520Eeg (10212): [stats] raw=9 result=5 valid=0 samples=2304 bad=0 lost=0 rate=512Hz
+12-04 18:59:40.796 D/G520Eeg (10212): [raw] #10 seq=14336 rate=512Hz samples=256 last=-38.0 total=2560 lost=0
+12-04 18:59:41.432 D/G520Eeg (10212): [result] #6 seq=7138 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=6
+12-04 18:59:41.433 D/G520Eeg (10212): [stats] raw=11 result=6 valid=0 samples=2816 bad=0 lost=0 rate=512Hz
+12-04 18:59:42.434 D/G520Eeg (10212): [result] #7 seq=7139 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=7
+12-04 18:59:42.434 D/G520Eeg (10212): [stats] raw=13 result=7 valid=0 samples=3328 bad=0 lost=0 rate=512Hz
+12-04 18:59:43.250 D/G520Eeg (10212): [raw] #15 seq=14341 rate=512Hz samples=256 last=-141.0 total=3840 lost=0
+12-04 18:59:43.433 D/G520Eeg (10212): [result] #8 seq=7140 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=8
+12-04 18:59:43.433 D/G520Eeg (10212): [stats] raw=15 result=8 valid=0 samples=3840 bad=0 lost=0 rate=512Hz
+12-04 18:59:44.433 D/G520Eeg (10212): [result] #9 seq=7141 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=9
+12-04 18:59:44.433 D/G520Eeg (10212): [stats] raw=17 result=9 valid=0 samples=4352 bad=0 lost=0 rate=512Hz
+12-04 18:59:45.433 D/G520Eeg (10212): [result] #10 seq=7142 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=10
+12-04 18:59:45.433 D/G520Eeg (10212): [stats] raw=19 result=10 valid=0 samples=4864 bad=0 lost=0 rate=512Hz
+12-04 18:59:45.809 D/G520Eeg (10212): [raw] #20 seq=14346 rate=512Hz samples=256 last=1274.0 total=5120 lost=0
+12-04 18:59:46.431 D/G520Eeg (10212): [result] #11 seq=7143 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=11
+12-04 18:59:47.447 D/G520Eeg (10212): [result] #12 seq=7144 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=12
+12-04 18:59:48.266 D/G520Eeg (10212): [raw] #25 seq=14351 rate=512Hz samples=256 last=141.0 total=6400 lost=0
+12-04 18:59:48.432 D/G520Eeg (10212): [result] #13 seq=7145 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=13
+12-04 18:59:49.437 D/G520Eeg (10212): [result] #14 seq=7146 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=14
+12-04 18:59:50.433 D/G520Eeg (10212): [result] #15 seq=7147 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=15
+12-04 18:59:50.725 D/G520Eeg (10212): [raw] #30 seq=14356 rate=512Hz samples=256 last=-380.0 total=7680 lost=0
+12-04 18:59:51.432 D/G520Eeg (10212): [result] #16 seq=7148 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=16
+12-04 18:59:52.433 D/G520Eeg (10212): [result] #17 seq=7149 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=17
+12-04 18:59:53.283 D/G520Eeg (10212): [raw] #35 seq=14361 rate=512Hz samples=256 last=8.0 total=8960 lost=0
+12-04 18:59:53.431 D/G520Eeg (10212): [result] #18 seq=7150 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=18
+12-04 18:59:54.512 D/G520Eeg (10212): [result] #19 seq=7151 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=19
+12-04 18:59:55.536 D/G520Eeg (10212): [result] #20 seq=7152 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=20
+12-04 18:59:55.536 D/G520Eeg (10212): [stats] raw=39 result=20 valid=0 samples=9984 bad=0 lost=0 rate=512Hz
+12-04 18:59:55.681 D/G520Eeg (10212): [raw] #40 seq=14366 rate=512Hz samples=256 last=-62.0 total=10240 lost=0
+12-04 18:59:56.433 D/G520Eeg (10212): [result] #21 seq=7153 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=21
+12-04 18:59:57.431 D/G520Eeg (10212): [result] #22 seq=7154 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=22
+12-04 18:59:58.200 D/G520Eeg (10212): [raw] #45 seq=14371 rate=512Hz samples=256 last=2047.0 total=11520 lost=0
+12-04 18:59:58.507 D/G520Eeg (10212): [result] #23 seq=7155 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=23
+12-04 18:59:59.537 D/G520Eeg (10212): [result] #24 seq=7156 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=24
+12-04 19:00:00.432 D/G520Eeg (10212): [result] #25 seq=7157 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=25
+12-04 19:00:00.772 D/G520Eeg (10212): [raw] #50 seq=14376 rate=512Hz samples=256 last=-343.0 total=12800 lost=0
+12-04 19:00:01.430 D/G520Eeg (10212): [result] #26 seq=7158 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=26
+12-04 19:00:02.433 D/G520Eeg (10212): [result] #27 seq=7159 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=27
+12-04 19:00:03.216 D/G520Eeg (10212): [raw] #55 seq=14381 rate=512Hz samples=256 last=27.0 total=14080 lost=0
+12-04 19:00:03.524 D/G520Eeg (10212): [result] #28 seq=7160 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=28
+12-04 19:00:04.430 D/G520Eeg (10212): [result] #29 seq=7161 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=29
+12-04 19:00:05.431 D/G520Eeg (10212): [result] #30 seq=7162 valid=false (emotion/confidence/artifact 均为 null) quality=54 无效包累计=30
+12-04 19:00:05.431 D/G520Eeg (10212): [stats] raw=59 result=30 valid=0 samples=15104 bad=0 lost=0 rate=512Hz
+12-04 19:00:05.674 D/G520Eeg (10212): [raw] #60 seq=14386 rate=512Hz samples=256 last=27.0 total=15360 lost=0
+12-04 19:00:06.497 I/G520Eeg (10212): [result] #31 seq=7163 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:07.517 I/G520Eeg (10212): [result] #32 seq=7164 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:08.235 D/G520Eeg (10212): [raw] #65 seq=14391 rate=512Hz samples=256 last=27.0 total=16640 lost=0
+12-04 19:00:08.433 I/G520Eeg (10212): [result] #33 seq=7165 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:09.467 I/G520Eeg (10212): [result] #34 seq=7166 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:10.492 I/G520Eeg (10212): [result] #35 seq=7167 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:10.623 D/G520Eeg (10212): [raw] #70 seq=14396 rate=512Hz samples=256 last=27.0 total=17920 lost=0
+12-04 19:00:11.512 I/G520Eeg (10212): [result] #36 seq=7168 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:12.536 I/G520Eeg (10212): [result] #37 seq=7169 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:13.151 D/G520Eeg (10212): [raw] #75 seq=14401 rate=512Hz samples=256 last=26.0 total=19200 lost=0
+12-04 19:00:13.560 I/G520Eeg (10212): [result] #38 seq=7170 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:14.482 I/G520Eeg (10212): [result] #39 seq=7171 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:15.449 I/G520Eeg (10212): [result] #40 seq=7172 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:15.449 D/G520Eeg (10212): [stats] raw=79 result=40 valid=10 samples=20224 bad=0 lost=0 rate=512Hz
+12-04 19:00:15.604 D/G520Eeg (10212): [raw] #80 seq=14406 rate=512Hz samples=256 last=27.0 total=20480 lost=0
+12-04 19:00:16.528 I/G520Eeg (10212): [result] #41 seq=7173 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:17.554 I/G520Eeg (10212): [result] #42 seq=7174 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:18.100 D/G520Eeg (10212): [raw] #85 seq=14411 rate=512Hz samples=256 last=27.0 total=21760 lost=0
+12-04 19:00:18.474 I/G520Eeg (10212): [result] #43 seq=7175 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:19.498 I/G520Eeg (10212): [result] #44 seq=7176 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:20.522 I/G520Eeg (10212): [result] #45 seq=7177 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:20.585 D/G520Eeg (10212): [raw] #90 seq=14416 rate=512Hz samples=256 last=27.0 total=23040 lost=0
+12-04 19:00:21.546 I/G520Eeg (10212): [result] #46 seq=7178 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:22.468 I/G520Eeg (10212): [result] #47 seq=7179 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:23.185 D/G520Eeg (10212): [raw] #95 seq=14421 rate=512Hz samples=256 last=27.0 total=24320 lost=0
+12-04 19:00:23.492 I/G520Eeg (10212): [result] #48 seq=7180 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:24.516 I/G520Eeg (10212): [result] #49 seq=7181 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:25.540 I/G520Eeg (10212): [result] #50 seq=7182 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:25.540 D/G520Eeg (10212): [stats] raw=99 result=50 valid=20 samples=25344 bad=0 lost=0 rate=512Hz
+12-04 19:00:25.566 D/G520Eeg (10212): [raw] #100 seq=14426 rate=512Hz samples=256 last=27.0 total=25600 lost=0
+12-04 19:00:26.565 I/G520Eeg (10212): [result] #51 seq=7183 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:27.485 I/G520Eeg (10212): [result] #52 seq=7184 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:28.100 D/G520Eeg (10212): [raw] #105 seq=14431 rate=512Hz samples=256 last=27.0 total=26880 lost=0
+12-04 19:00:28.510 I/G520Eeg (10212): [result] #53 seq=7185 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:29.535 I/G520Eeg (10212): [result] #54 seq=7186 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:30.558 I/G520Eeg (10212): [result] #55 seq=7187 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:30.559 D/G520Eeg (10212): [raw] #110 seq=14436 rate=512Hz samples=256 last=27.0 total=28160 lost=0
+12-04 19:00:31.481 I/G520Eeg (10212): [result] #56 seq=7188 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:32.504 I/G520Eeg (10212): [result] #57 seq=7189 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:33.118 D/G520Eeg (10212): [raw] #115 seq=14441 rate=512Hz samples=256 last=27.0 total=29440 lost=0
+12-04 19:00:33.529 I/G520Eeg (10212): [result] #58 seq=7190 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:34.553 I/G520Eeg (10212): [result] #59 seq=7191 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:35.575 I/G520Eeg (10212): [result] #60 seq=7192 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:35.575 D/G520Eeg (10212): [stats] raw=119 result=60 valid=30 samples=30464 bad=0 lost=0 rate=512Hz
+12-04 19:00:35.576 D/G520Eeg (10212): [raw] #120 seq=14446 rate=512Hz samples=256 last=27.0 total=30720 lost=0
+12-04 19:00:36.498 I/G520Eeg (10212): [result] #61 seq=7193 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:37.521 I/G520Eeg (10212): [result] #62 seq=7194 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:38.033 D/G520Eeg (10212): [raw] #125 seq=14451 rate=512Hz samples=256 last=27.0 total=32000 lost=0
+12-04 19:00:38.546 I/G520Eeg (10212): [result] #63 seq=7195 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:39.570 I/G520Eeg (10212): [result] #64 seq=7196 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:40.595 D/G520Eeg (10212): [raw] #130 seq=14456 rate=512Hz samples=256 last=27.0 total=33280 lost=0
+12-04 19:00:40.596 I/G520Eeg (10212): [result] #65 seq=7197 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:41.512 I/G520Eeg (10212): [result] #66 seq=7198 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:42.539 I/G520Eeg (10212): [result] #67 seq=7199 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:43.052 D/G520Eeg (10212): [raw] #135 seq=14461 rate=512Hz samples=256 last=27.0 total=34560 lost=0
+12-04 19:00:43.565 I/G520Eeg (10212): [result] #68 seq=7200 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:44.589 I/G520Eeg (10212): [result] #69 seq=7201 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:45.611 D/G520Eeg (10212): [raw] #140 seq=14466 rate=512Hz samples=256 last=27.0 total=35840 lost=0
+12-04 19:00:45.612 I/G520Eeg (10212): [result] #70 seq=7202 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:45.612 D/G520Eeg (10212): [stats] raw=140 result=70 valid=40 samples=35840 bad=0 lost=0 rate=512Hz
+12-04 19:00:46.534 I/G520Eeg (10212): [result] #71 seq=7203 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:47.558 I/G520Eeg (10212): [result] #72 seq=7204 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:48.070 D/G520Eeg (10212): [raw] #145 seq=14471 rate=512Hz samples=256 last=27.0 total=37120 lost=0
+12-04 19:00:48.581 I/G520Eeg (10212): [result] #73 seq=7205 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:49.519 I/G520Eeg (10212): [result] #74 seq=7206 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:50.527 D/G520Eeg (10212): [raw] #150 seq=14476 rate=512Hz samples=256 last=27.0 total=38400 lost=0
+12-04 19:00:50.528 I/G520Eeg (10212): [result] #75 seq=7207 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:51.552 I/G520Eeg (10212): [result] #76 seq=7208 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:52.575 I/G520Eeg (10212): [result] #77 seq=7209 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:52.985 D/G520Eeg (10212): [raw] #155 seq=14481 rate=512Hz samples=256 last=27.0 total=39680 lost=0
+12-04 19:00:53.522 I/G520Eeg (10212): [result] #78 seq=7210 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:54.523 I/G520Eeg (10212): [result] #79 seq=7211 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:55.545 D/G520Eeg (10212): [raw] #160 seq=14486 rate=512Hz samples=256 last=27.0 total=40960 lost=0
+12-04 19:00:55.545 I/G520Eeg (10212): [result] #80 seq=7212 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:55.545 D/G520Eeg (10212): [stats] raw=160 result=80 valid=50 samples=40960 bad=0 lost=0 rate=512Hz
+12-04 19:00:56.524 I/G520Eeg (10212): [result] #81 seq=7213 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:57.525 I/G520Eeg (10212): [result] #82 seq=7214 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:58.003 D/G520Eeg (10212): [raw] #165 seq=14491 rate=512Hz samples=256 last=27.0 total=42240 lost=0
+12-04 19:00:58.526 I/G520Eeg (10212): [result] #83 seq=7215 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:00:59.538 I/G520Eeg (10212): [result] #84 seq=7216 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:01:00.460 D/G520Eeg (10212): [raw] #170 seq=14496 rate=512Hz samples=256 last=26.0 total=43520 lost=0
+12-04 19:01:00.528 I/G520Eeg (10212): [result] #85 seq=7217 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:01:01.530 I/G520Eeg (10212): [result] #86 seq=7218 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:01:02.530 I/G520Eeg (10212): [result] #87 seq=7219 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:01:03.019 D/G520Eeg (10212): [raw] #175 seq=14501 rate=512Hz samples=256 last=27.0 total=44800 lost=0
+12-04 19:01:03.531 I/G520Eeg (10212): [result] #88 seq=7220 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:01:04.534 I/G520Eeg (10212): [result] #89 seq=7221 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:01:05.479 D/G520Eeg (10212): [raw] #180 seq=14506 rate=512Hz samples=256 last=27.0 total=46080 lost=0
+12-04 19:01:05.538 D/G520Eeg (10212): [result] #90 seq=7222 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=31
+12-04 19:01:05.538 D/G520Eeg (10212): [stats] raw=180 result=90 valid=59 samples=46080 bad=0 lost=0 rate=512Hz
+12-04 19:01:06.535 D/G520Eeg (10212): [result] #91 seq=7223 valid=false (emotion/confidence/artifact 均为 null) quality=54 无效包累计=32
+12-04 19:01:07.539 I/G520Eeg (10212): [result] #92 seq=7224 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:01:07.935 D/G520Eeg (10212): [raw] #185 seq=14511 rate=512Hz samples=256 last=27.0 total=47360 lost=0
+12-04 19:01:08.537 I/G520Eeg (10212): [result] #93 seq=7225 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:01:09.538 I/G520Eeg (10212): [result] #94 seq=7226 emotion=30 confidence=50 artifact=0 quality=54
+12-04 19:01:10.496 D/G520Eeg (10212): [raw] #190 seq=14516 rate=512Hz samples=256 last=-165.0 total=48640 lost=0
+12-04 19:01:10.543 I/G520Eeg (10212): [result] #95 seq=7227 emotion=95 confidence=95 artifact=1 quality=51
+12-04 19:01:11.542 D/G520Eeg (10212): [result] #96 seq=7228 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=33
+12-04 19:01:12.539 D/G520Eeg (10212): [result] #97 seq=7229 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=34
+12-04 19:01:12.958 D/G520Eeg (10212): [raw] #195 seq=14521 rate=512Hz samples=256 last=-1896.0 total=49920 lost=0
+12-04 19:01:13.538 D/G520Eeg (10212): [result] #98 seq=7230 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=35
+12-04 19:01:14.539 D/G520Eeg (10212): [result] #99 seq=7231 valid=false (emotion/confidence/artifact 均为 null) quality=80 无效包累计=36
+12-04 19:01:15.411 D/G520Eeg (10212): [raw] #200 seq=14526 rate=512Hz samples=256 last=-2048.0 total=51200 lost=0
+12-04 19:01:15.539 D/G520Eeg (10212): [result] #100 seq=7232 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=37
+12-04 19:01:15.540 D/G520Eeg (10212): [stats] raw=200 result=100 valid=63 samples=51200 bad=0 lost=0 rate=512Hz
+12-04 19:01:16.540 D/G520Eeg (10212): [result] #101 seq=7233 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=38
+12-04 19:01:17.552 D/G520Eeg (10212): [result] #102 seq=7234 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=39
+12-04 19:01:17.987 D/G520Eeg (10212): [raw] #205 seq=14531 rate=512Hz samples=256 last=960.0 total=52480 lost=0
+12-04 19:01:18.540 D/G520Eeg (10212): [result] #103 seq=7235 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=40
+12-04 19:01:19.540 D/G520Eeg (10212): [result] #104 seq=7236 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=41
+12-04 19:01:20.429 D/G520Eeg (10212): [raw] #210 seq=14536 rate=512Hz samples=256 last=1652.0 total=53760 lost=0
+12-04 19:01:20.539 D/G520Eeg (10212): [result] #105 seq=7237 valid=false (emotion/confidence/artifact 均为 null) quality=200 无效包累计=42
+12-04 19:01:20.901 I/G520EegUdp(10212): [udp] 接收停止，本轮共 315 个包
+12-04 19:01:20.901 I/G520Eeg (10212): [ble] 发送 eeg_stop → {"cmd":"eeg_stop","request_id":"be96f091-e035-43df-b900-05ec4b889a24","session_id":"a92c2bff-aa00-465f-8c3b-a0c6663f25d5"}
+12-04 19:01:20.901 I/BleManager(10212): 发送数据：{"action":"app_data","cmd":"ack","data":{"data":"{\"cmd\":\"eeg_stop\",\"request_id\":\"be96f091-e035-43df-b900-05ec4b889a24\",\"session_id\":\"a92c2bff-aa00-465f-8c3b-a0c6663f25d5\"}"},"pkg":"com.goolton.eegservice"}
+12-04 19:01:20.903 I/G520Eeg (10212): [session] 已停止 raw=210 result=105 valid=63
+12-04 19:01:21.049 I/BleManager(10212): 收到服务器消息：{"action":"app_data","cmd":"ack"}
+12-04 19:01:21.052 D/G520Link(10212): raw={"action":"app_data","cmd":"ack"}
+12-04 19:01:21.052 I/G520Link(10212): [ble] ← action=APP_DATA cmd=ACK
+12-04 19:01:21.100 I/BleManager(10212): 收到服务器消息：{"action":"app_data","cmd":"ack","data":{"data":"{\"code\":\"BCI_4001\",\"event\":\"error\",\"message\":\"Unsupported BCI command\"}"},"pkg":"com.goolton.eegservice"}
+12-04 19:01:21.103 D/G520Link(10212): raw={"action":"app_data","cmd":"ack","data":{"data":"{\"code\":\"BCI_4001\",\"event\":\"error\",\"message\":\"Unsupported BCI command\"}"},"pkg":"com.goolton.eegservice"}
+12-04 19:01:21.103 I/G520Link(10212): [ble] ← action=APP_DATA cmd=ACK data={"code":"BCI_4001","event":"error","message":"Unsupported BCI command"}
+12-04 19:01:21.105 I/G520Eeg (10212): [event] error ← {"code":"BCI_4001","event":"error","message":"Unsupported BCI command"}
+12-04 19:01:21.194 I/BleManager(10212): 收到服务器消息：{"action":"app_data","cmd":"ack","data":{"data":"{\"event\":\"eeg_status\",\"request_id\":\"be96f091-e035-43df-b900-05ec4b889a24\",\"session_id\":\"a92c2bff-aa00-465f-8c3b-a0c6663f25d5\",\"state\":\"IDLE\"}"},"pkg":"com.goolton.eegservice"}
+12-04 19:01:21.196 D/G520Link(10212): raw={"action":"app_data","cmd":"ack","data":{"data":"{\"event\":\"eeg_status\",\"request_id\":\"be96f091-e035-43df-b900-05ec4b889a24\",\"session_id\":\"a92c2bff-aa00-465f-8c3b-a0c6663f25d5\",\"state\":\"IDLE\"}"},"pkg":"com.goolton.eegservice"}
+12-04 19:01:21.196 I/G520Link(10212): [ble] ← action=APP_DATA cmd=ACK data={"event":"eeg_status","request_id":"be96f091-e035-43df-b900-05ec4b889a24","session_id":"a92c2bff-aa00-465f-8c3b-a0c6663f25d5","state":"IDLE"}
+12-04 19:01:21.198 I/G520Eeg (10212): [event] eeg_status ← {"event":"eeg_status","request_id":"be96f091-e035-43df-b900-05ec4b889a24","session_id":"a92c2bff-aa00-465f-8c3b-a0c6663f25d5","state":"IDLE"}
